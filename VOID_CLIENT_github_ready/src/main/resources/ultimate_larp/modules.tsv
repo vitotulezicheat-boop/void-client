@@ -1,0 +1,569 @@
+id	name	collection	category	editions	kind	status	notes
+ultimate_larp_block_outline	Block Outline	ULTIMATE_LARP	Visuals	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_skeleton	Skeleton	ULTIMATE_LARP	Visuals	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_sky	Sky	ULTIMATE_LARP	Visuals	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_nova_custom_sky	Nova Custom Sky	ULTIMATE_LARP	Visuals	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_majestic_skies	Majestic Skies	ULTIMATE_LARP	Visuals	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_bunny_sky	Bunny Sky	ULTIMATE_LARP	Visuals	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_shockwave	Shockwave	ULTIMATE_LARP	Effects	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_walking_hands	Walking Hands	ULTIMATE_LARP	Effects	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_totem_customizer	Totem Customizer	ULTIMATE_LARP	Cosmetics	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_purple_camo_pickaxe	Purple Camo Pickaxe	ULTIMATE_LARP	Cosmetics	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_kill_effects	Kill Effects	ULTIMATE_LARP	Effects	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_larp_emotes	LARP Emotes	ULTIMATE_LARP	Cosmetics	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_finishers	Finishers	ULTIMATE_LARP	Cosmetics	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_roblox_r6_r15_avatars	Roblox R6/R15 Avatars	ULTIMATE_LARP	Cosmetics	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_avatar_catalog	Avatar Catalog	ULTIMATE_LARP	Cosmetics	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_cosmetic_accessories	Cosmetic Accessories	ULTIMATE_LARP	Cosmetics	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_camera_tweaks	Camera Tweaks	ULTIMATE_LARP	Camera	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_camera_360	Camera 360	ULTIMATE_LARP	Camera	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_hud_editor	HUD Editor	ULTIMATE_LARP	HUD	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_widget_editor	Widget Editor	ULTIMATE_LARP	HUD	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_performance	Performance	ULTIMATE_LARP	Performance	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_shaders	Shaders	ULTIMATE_LARP	Visuals	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_custom_crosshair	Custom Crosshair	ULTIMATE_LARP	Visuals	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_custom_hotbar	Custom Hotbar	ULTIMATE_LARP	HUD	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_custom_tab_list	Custom Tab List	ULTIMATE_LARP	HUD	BOTH	visual	specified	Preserve the existing specification; do not replace or simplify.
+ultimate_larp_aim_assist	Aim Assist	ULTIMATE_LARP	Combat	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_kill_aura	Kill Aura	ULTIMATE_LARP	Combat	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_triggerbot	Triggerbot	ULTIMATE_LARP	Combat	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_crystal_aura	Crystal Aura	ULTIMATE_LARP	Combat	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_auto_crystal	Auto Crystal	ULTIMATE_LARP	Combat	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_auto_totem	Auto Totem	ULTIMATE_LARP	Combat	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_auto_armor	Auto Armor	ULTIMATE_LARP	Combat	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_auto_clicker	Auto Clicker	ULTIMATE_LARP	Combat	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_shield_breaker	Shield Breaker	ULTIMATE_LARP	Combat	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_mace_utilities	Mace Utilities	ULTIMATE_LARP	Combat	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_sprint	Sprint	ULTIMATE_LARP	Movement	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_speed	Speed	ULTIMATE_LARP	Movement	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_elytra_utilities	Elytra Utilities	ULTIMATE_LARP	Movement	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_boat_fly	Boat Fly	ULTIMATE_LARP	Movement	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_step	Step	ULTIMATE_LARP	Movement	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_no_fall	No Fall	ULTIMATE_LARP	Movement	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_freecam	Freecam	ULTIMATE_LARP	Movement	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_freelook	Freelook	ULTIMATE_LARP	Movement	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_auto_walk	Auto Walk	ULTIMATE_LARP	Movement	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_player_esp	Player ESP	ULTIMATE_LARP	Player	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_entity_esp	Entity ESP	ULTIMATE_LARP	Player	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_friends	Friends	ULTIMATE_LARP	Player	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_target_hud	Target HUD	ULTIMATE_LARP	Player	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_nametags	Nametags	ULTIMATE_LARP	Player	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_block_esp	Block ESP	ULTIMATE_LARP	Render	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_storage_esp	Storage ESP	ULTIMATE_LARP	Render	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_x_ray	X-Ray	ULTIMATE_LARP	Render	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_tracers	Tracers	ULTIMATE_LARP	Render	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_trajectories	Trajectories	ULTIMATE_LARP	Render	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_chunk_finder	Chunk Finder	ULTIMATE_LARP	Basefinder	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_sus_chunk_finder	Sus Chunk Finder	ULTIMATE_LARP	Basefinder	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_netherite_finder	Netherite Finder	ULTIMATE_LARP	Basefinder	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_tunnel_finder	Tunnel Finder	ULTIMATE_LARP	Basefinder	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_spawner_finder	Spawner Finder	ULTIMATE_LARP	Basefinder	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_chest_finder	Chest Finder	ULTIMATE_LARP	Basefinder	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_world_anomaly_scanner	World Anomaly Scanner	ULTIMATE_LARP	Basefinder	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.; GEEG sub-group within Basefinder
+ultimate_larp_player_detection	Player Detection	ULTIMATE_LARP	Basefinder	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.; GEEG sub-group within Basefinder
+ultimate_larp_block_finder	Block Finder	ULTIMATE_LARP	Basefinder	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.; GEEG sub-group within Basefinder
+ultimate_larp_cave_analyzer	Cave Analyzer	ULTIMATE_LARP	Basefinder	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.; moved from World Analysis into Basefinder per user instruction
+ultimate_larp_chunk_analyzer	Chunk Analyzer	ULTIMATE_LARP	Basefinder	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.; moved from World Analysis into Basefinder per user instruction
+ultimate_larp_chunk_logger	Chunk Logger	ULTIMATE_LARP	Basefinder	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.; moved from World Analysis into Basefinder per user instruction
+ultimate_larp_region_map	Region Map	ULTIMATE_LARP	Basefinder	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.; moved from World Analysis into Basefinder per user instruction
+ultimate_larp_auto_eat	Auto Eat	ULTIMATE_LARP	Utilities	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_auto_tool	Auto Tool	ULTIMATE_LARP	Utilities	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+ultimate_larp_inventory_utilities	Inventory Utilities	ULTIMATE_LARP	Utilities	FULL_ONLY	gameplay_or_analysis	specified	FULL-only per the recovered edition boundary.
+nova_spotify	Spotify	NOVA	HUD	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_target_info	Target Info	NOVA	HUD	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_arrow	Arrow	NOVA	HUD	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_custom_boss_bar	Custom Boss Bar	NOVA	HUD	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_event_notifier	Event Notifier	NOVA	HUD	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_hearts	Hearts	NOVA	HUD	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_custom_scoreboard	Custom Scoreboard	NOVA	HUD	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_zoom	Zoom	NOVA	HUD	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_damage_feed	Damage Feed	NOVA	HUD	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_attack_indicator	Attack Indicator	NOVA	HUD	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_combat_notifier	Combat Notifier	NOVA	HUD	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_item_counter	Item Counter	NOVA	HUD	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_custom_hotbar	Custom Hotbar	NOVA	HUD	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_custom_tab_list	Custom Tab List	NOVA	HUD	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_streamer_mode	Streamer Mode	NOVA	HUD	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_toggle_sprint	Toggle Sprint	NOVA	HUD	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_aspect_ratio	Aspect Ratio	NOVA	HUD	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_nova_players	Nova Players	NOVA	HUD	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_performance	Performance	NOVA	HUD	BOTH	visual_client	implemented	Implemented in Stage 2: live HUD rendering or reversible client setting; independently toggleable and persisted per edition.
+nova_shaders	Shaders	NOVA	HUD	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_cooldown_timer	Cooldown Timer	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_hitbox	Hitbox	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_block_overlay	Block Overlay	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_custom_hit	Custom Hit	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_critical_health	Critical Health	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_waypoints	Waypoints	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_crosshair	Crosshair	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_heal_helper	Heal Helper	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_target_marker	Target Marker	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_trajectories	Trajectories	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_kill_effect	Kill Effect	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_speed_lines	Speed Lines	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_dynamic_lights	Dynamic Lights	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_custom_weapon	Custom Weapon	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_camera_360	Camera 360	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_camera_tweaks	Camera Tweaks	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_custom_hand	Custom Hand	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_norender	NoRender	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_custom_sky	Custom Sky	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_custom_weather	Custom Weather	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_particles	Particles	NOVA	Visuals	BOTH	visual_client	specified	Nova is a visual-client collection; include in FULL and VISUALS.
+nova_fullbright	Fullbright	NOVA	Visuals	BOTH	visual_client	implemented	Implemented in Stage 2: live HUD rendering or reversible client setting; independently toggleable and persisted per edition.
+bunny_lyrics	Lyrics	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_better_chat	Better Chat	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_nametags	Nametags	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_low_health_warning	Low Health Warning	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_fps_counter	FPS Counter	BUNNY	HUD	BOTH	visual_client	implemented	Implemented in Stage 2: live HUD rendering or reversible client setting; independently toggleable and persisted per edition.
+bunny_coordinates	Coordinates	BUNNY	HUD	BOTH	visual_client	implemented	Implemented in Stage 2: live HUD rendering or reversible client setting; independently toggleable and persisted per edition.
+bunny_ping	Ping	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_combat_counter	Combat Counter	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_player_status	Player Status	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_potion_status	Potion Status	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_pet_counter	Pet Counter	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_server_info	Server Info	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_biome	Biome	BUNNY	HUD	BOTH	visual_client	implemented	Implemented in Stage 2: live HUD rendering or reversible client setting; independently toggleable and persisted per edition.
+bunny_world_effect	World Effect	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_cooldowns	Cooldowns	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_food_preview	Food Preview	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_reach_display	Reach Display	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_item_counter	Item Counter	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_player_profile	Player Profile	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_team_view	Team View	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_tnt_countdown	TNT Countdown	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_boss_bars	Boss Bars	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_better_f3	Better F3	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_clock	Clock	BUNNY	HUD	BOTH	visual_client	implemented	Implemented in Stage 2: live HUD rendering or reversible client setting; independently toggleable and persisted per edition.
+bunny_speed	Speed	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_memory	Memory	BUNNY	HUD	BOTH	visual_client	implemented	Implemented in Stage 2: live HUD rendering or reversible client setting; independently toggleable and persisted per edition.
+bunny_world_clock	World Clock	BUNNY	HUD	BOTH	visual_client	implemented	Implemented in Stage 2: live HUD rendering or reversible client setting; independently toggleable and persisted per edition.
+bunny_now_playing	Now Playing	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_your_name	Your Name	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_smooth_hotbar	Smooth Hotbar	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_tab_list	Tab List	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_pack_display	Pack Display	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_titles	Titles	BUNNY	HUD	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_smooth_outline	Smooth Outline	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_sky	Sky	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_clouds	Clouds	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_world_style	World Style	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_3d_menu	3D Menu	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_item_glow	Item Glow	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_viewmodel_effect	Viewmodel Effect	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_custom_totem	Custom Totem	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_bunny_shadows	Bunny Shadows	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_cloud_animation	Cloud Animation	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_3d_items	3D Items	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_no_background	No Background	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_color_saturation	Color Saturation	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_hand_sway	Hand Sway	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_3d_skins	3D Skins	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_glint_color	Glint Color	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_hit_color	Hit Color	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_block_outline	Block Outline	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_chunk_borders	Chunk Borders	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_fog	Fog	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_viewmodel	Viewmodel	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_crosshair	Crosshair	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_time_changer	Time Changer	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_hide_big_titles	Hide Big Titles	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_motion_blur	Motion Blur	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_stretched_resolution	Stretched Resolution	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_block_animation	Block Animation	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_legacy_visuals	Legacy Visuals	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_legit_chams	Legit Chams	BUNNY	Visuals	BOTH	visual_client	unverified	Bunny is a visual-client collection; include in FULL and VISUALS. Label or exact behavior needs frame/source confirmation.
+bunny_level_of_detail	Level of Detail	BUNNY	Visuals	BOTH	visual_client	unverified	Bunny is a visual-client collection; include in FULL and VISUALS. Label or exact behavior needs frame/source confirmation.
+bunny_lower_detail	Lower Detail	BUNNY	Visuals	BOTH	visual_client	unverified	Bunny is a visual-client collection; include in FULL and VISUALS. Label or exact behavior needs frame/source confirmation.
+bunny_clear_glass	Clear Glass	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_end_crystals	End Crystals	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_custom_sky	Custom Sky	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_no_hand_dip	No Hand Dip	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_light_levels	Light Levels	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_clean_edges	Clean Edges	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_chunk_animation	Chunk Animation	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_no_bedrock	No Bedrock	BUNNY	Visuals	BOTH	visual_client	unverified	Bunny is a visual-client collection; include in FULL and VISUALS. Label or exact behavior needs frame/source confirmation.
+bunny_fog_customizer	Fog Customizer	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_menu_blur	Menu Blur	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_static_fov	Static FOV	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_smooth_fov	Smooth FOV	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_low_fire	Low Fire	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_clean_water	Clean Water	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_clear_water	Clear Water	BUNNY	Visuals	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_fullbright	Fullbright	BUNNY	Visuals	BOTH	visual_client	implemented	Implemented in Stage 2: live HUD rendering or reversible client setting; independently toggleable and persisted per edition.
+bunny_hit_effects	Hit Effects	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_jump_land	Jump & Land	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_explosions	Explosions	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_kill_effects	Kill Effects	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_trails	Trails	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_ambient_particles	Ambient Particles	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_china_hat	China Hat	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_skeleton	Skeleton	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_change_weather	Change Weather	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_particle_limiter	Particle Limiter	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_dynamic_lights	Dynamic Lights	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_item_physics	Item Physics	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_death_animations	Death Animations	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_auras	Auras	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_no_water_effects	No Water Effects	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_no_animations	No Animations	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_click_sounds	Click Sounds	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_shiny_pots	Shiny Pots	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_sound_filters	Sound Filters	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_portal_sounds	Portal Sounds	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_particle_gravity	Particle Gravity	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_enhanced_audio	Enhanced Audio	BUNNY	Effects	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_crystal_pvp	Crystal PvP	BUNNY	PvP	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_target	Target	BUNNY	PvP	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_fast_equip	Fast Equip	BUNNY	PvP	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_quick_action	Quick Action	BUNNY	PvP	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_toggle_sneak	Toggle Sneak	BUNNY	PvP	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_no_bounce	No Bounce	BUNNY	PvP	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_snap_look	Snap Look	BUNNY	PvP	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_pvp_tiers	PvP Tiers	BUNNY	PvP	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_bedrock_flight	Bedrock Flight	BUNNY	PvP	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_swing_speed	Swing Speed	BUNNY	PvP	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_smooth_swap	Smooth Swap	BUNNY	PvP	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_flight_speed	Flight Speed	BUNNY	PvP	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_hitboxes	Hitboxes	BUNNY	PvP	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_free_look	Free Look	BUNNY	PvP	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_always_sprint	Always Sprint	BUNNY	PvP	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_mctiers	MCTiers	BUNNY	PvP	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_disable_camera	Disable Camera	BUNNY	World	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_shulker_map_preview	Shulker & Map Preview	BUNNY	World	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_inventory	Inventory	BUNNY	World	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_hide_plants	Hide Plants	BUNNY	World	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_redstone_gates	Redstone Gates	BUNNY	World	BOTH	visual_client	unverified	Bunny is a visual-client collection; include in FULL and VISUALS. Label or exact behavior needs frame/source confirmation.
+bunny_chat_heads	Chat Heads	BUNNY	Social	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_nick_hider	Nick Hider	BUNNY	Social	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_voice_chat	Voice Chat	BUNNY	Social	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_voice_overlay	Voice Overlay	BUNNY	Social	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_bunny_badges	Bunny Badges	BUNNY	Social	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_realistic_capes	Realistic Capes	BUNNY	Social	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_capes	Capes	BUNNY	Social	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_auto_reconnect	Auto Reconnect	BUNNY	Utilities	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_screenshots	Screenshots	BUNNY	Utilities	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_mouse_tweaks	Mouse Tweaks	BUNNY	Utilities	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_steady_camera	Steady Camera	BUNNY	Utilities	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_dynamic_hands	Dynamic Hands	BUNNY	Utilities	BOTH	visual_client	unverified	Bunny is a visual-client collection; include in FULL and VISUALS. Label or exact behavior needs frame/source confirmation.
+bunny_item_limit	Item Limit	BUNNY	Utilities	BOTH	visual_client	unverified	Bunny is a visual-client collection; include in FULL and VISUALS. Label or exact behavior needs frame/source confirmation.
+bunny_clips	Clips	BUNNY	Utilities	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_anti_leak	Anti-leak	BUNNY	Utilities	BOTH	visual_client	unverified	Bunny is a visual-client collection; include in FULL and VISUALS. Label or exact behavior needs frame/source confirmation.
+bunny_sword_on_your_back	Sword on Your Back	BUNNY	Utilities	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_borderless_fullscreen	Borderless Fullscreen	BUNNY	Utilities	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+bunny_texture_packs	Texture Packs	BUNNY	Utilities	BOTH	visual_client	specified	Bunny is a visual-client collection; include in FULL and VISUALS.
+client_addon_area_miner	Area Miner	CLIENT_EXPANSION	Basefinder	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Anubis. Feature behavior/settings require independent specification and implementation.
+client_addon_block_entity_debug	Block Entity Debug	CLIENT_EXPANSION	Basefinder	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_light_finder	Light Finder	CLIENT_EXPANSION	Basefinder	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_media_base_finder	Media Base Finder	CLIENT_EXPANSION	Basefinder	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Anubis. Feature behavior/settings require independent specification and implementation.
+client_addon_prime_chunk_finder	Prime Chunk Finder	CLIENT_EXPANSION	Basefinder	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_seed_chunk_finder	Seed Chunk Finder	CLIENT_EXPANSION	Basefinder	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_suspicious_esp	Suspicious ESP	CLIENT_EXPANSION	Basefinder	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_anti_spam	Anti Spam	CLIENT_EXPANSION	Chat	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_complete	Auto Complete	CLIENT_EXPANSION	Chat	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_chat_translator	Chat Translator	CLIENT_EXPANSION	Chat	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_fancy_chat	Fancy Chat	CLIENT_EXPANSION	Chat	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_force_op	Force OP	CLIENT_EXPANSION	Chat	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_infinichat	InfiniChat	CLIENT_EXPANSION	Chat	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_mass_tpa	Mass TPA	CLIENT_EXPANSION	Chat	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_no_chat_reports	No Chat Reports	CLIENT_EXPANSION	Chat	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_spammer	Spammer	CLIENT_EXPANSION	Chat	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_chat_macro	Chat Macro	CLIENT_EXPANSION	Client	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_proxy	Proxy	CLIENT_EXPANSION	Client	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_radio	Radio	CLIENT_EXPANSION	Client	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_anchor_aura	Anchor Aura	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Anubis. Feature behavior/settings require independent specification and implementation.
+client_addon_anti_anvil	Anti Anvil	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_anti_bed	Anti Bed	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_anti_knockback	Anti Knockback	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_arrow_dmg	Arrow DMG	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_arrow_dodge	Arrow Dodge	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_attack_aura	Attack Aura	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Gooba. Feature behavior/settings require independent specification and implementation.
+client_addon_attribute_swap	Attribute Swap	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_anvil	Auto Anvil	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_city	Auto City	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_double_hand	Auto Double Hand	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_exp	Auto EXP	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_hit_crystal	Auto Hit Crystal	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_inv_totem	Auto Inv Totem	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_jump_reset	Auto Jump Reset	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_leave	Auto Leave	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_log	Auto Log	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton, Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_potion	Auto Potion	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_soup	Auto Soup	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_sword	Auto Sword	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_trap	Auto Trap	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_weapon	Auto Weapon	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_web	Auto Web	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_bed_aura	Bed Aura	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_bow_aimbot	Bow Aimbot	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor, Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_bow_spam	Bow Spam	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_burrow	Burrow	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_click_aura	Click Aura	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_criticals	Criticals	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_crystal_macro	Crystal Macro	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Anubis. Feature behavior/settings require independent specification and implementation.
+client_addon_crystal_optimizer	Crystal Optimizer	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_crystal_pvp_bot	Crystal PvP Bot	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Anubis. Feature behavior/settings require independent specification and implementation.
+client_addon_double_anchor	Double Anchor	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_fake_tiers	Fake Tiers	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Gooba. Feature behavior/settings require independent specification and implementation.
+client_addon_fakelag	FakeLag	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Gooba. Feature behavior/settings require independent specification and implementation.
+client_addon_fight_bot	Fight Bot	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_hole_filler	Hole Filler	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_hover_totem	Hover Totem	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_kill_aura_legit	Kill Aura Legit	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_mace_bomber	Mace Bomber	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_mace_dmg	Mace DMG	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_mace_exploit	Mace Exploit	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Gooba. Feature behavior/settings require independent specification and implementation.
+client_addon_mace_swap	Mace Swap	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_multi_aura	Multi Aura	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_no_friend_damage	No Friend Damage	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Gooba. Feature behavior/settings require independent specification and implementation.
+client_addon_no_hit_delay	No Hit Delay	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_offhand	Offhand	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_optimized_crystals	Optimized Crystals	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Gooba. Feature behavior/settings require independent specification and implementation.
+client_addon_protect	Protect	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_quiver	Quiver	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_safe_anchor	Safe Anchor	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Gooba. Feature behavior/settings require independent specification and implementation.
+client_addon_self_anvil	Self Anvil	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_self_trap	Self Trap	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_self_web	Self Web	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_spear_swap	Spear Swap	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Gooba, Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_static_hitboxes	Static HitBoxes	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_surround	Surround	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_sword_pvp_bot	Sword PvP Bot	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Anubis. Feature behavior/settings require independent specification and implementation.
+client_addon_totem_offhand	Totem Offhand	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_tp_aura	TP Aura	CLIENT_EXPANSION	Combat	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_ah_sell	AH Sell	CLIENT_EXPANSION	Donut Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Anubis. Feature behavior/settings require independent specification and implementation.
+client_addon_ah_sniper	AH Sniper	CLIENT_EXPANSION	Donut Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Anubis. Feature behavior/settings require independent specification and implementation.
+client_addon_anti_vanish	Anti Vanish	CLIENT_EXPANSION	Basefinder	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Anubis. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_sell	Auto Sell	CLIENT_EXPANSION	Donut Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Anubis. Feature behavior/settings require independent specification and implementation.
+client_addon_fake_stats	Fake Stats	CLIENT_EXPANSION	Donut Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Anubis. Feature behavior/settings require independent specification and implementation.
+client_addon_no_inv_leak	No Inv Leak	CLIENT_EXPANSION	Basefinder	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Anubis. Feature behavior/settings require independent specification and implementation.
+client_addon_order_ah_trader	Order AH Trader	CLIENT_EXPANSION	Donut Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Anubis. Feature behavior/settings require independent specification and implementation.
+client_addon_order_dropper	Order Dropper	CLIENT_EXPANSION	Donut Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Anubis. Feature behavior/settings require independent specification and implementation.
+client_addon_tpahere_kill_bot	Tpahere Kill Bot	CLIENT_EXPANSION	Donut Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Anubis. Feature behavior/settings require independent specification and implementation.
+client_addon_derp	Derp	CLIENT_EXPANSION	Fun	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_head_roll	Head Roll	CLIENT_EXPANSION	Fun	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_lsd	LSD	CLIENT_EXPANSION	Fun	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_miley_cyrus	Miley Cyrus	CLIENT_EXPANSION	Fun	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_rainbow_ui	Rainbow UI	CLIENT_EXPANSION	Fun	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_skin_derp	Skin Derp	CLIENT_EXPANSION	Fun	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_tired	Tired	CLIENT_EXPANSION	Fun	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_air_jump	Air Jump	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_anchor	Anchor	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_anti_entity_push	Anti Entity Push	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_anti_void	Anti Void	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_anti_water_push	Anti Water Push	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_jump	Auto Jump	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_swim	Auto Swim	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_wasp	Auto Wasp	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_blink	Blink	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_bunny_hop	Bunny Hop	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_click_tp	Click TP	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_creative_flight	Creative Flight	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_dolphin	Dolphin	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_elytra_boost	Elytra Boost	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_elytra_fly	Elytra Fly	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_entity_control	Entity Control	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_extra_elytra	Extra Elytra	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_fast_climb	Fast Climb	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_fast_ladder	Fast Ladder	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_fish	Fish	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_flight	Flight	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_follow	Follow	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_glide	Glide	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_gui_move	GUI Move	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_high_jump	High Jump	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_inv_walk	Inv Walk	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_jesus	Jesus	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_jetpack	Jetpack	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_long_jump	Long Jump	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_no_levitation	No Levitation	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_no_slow	No Slow	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_no_slowdown	No Slowdown	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_no_web	No Web	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_noclip	NoClip	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_parkour	Parkour	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_reverse_step	Reverse Step	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_safe_walk	Safe Walk	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_scaffold	Scaffold	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_slippy	Slippy	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_sneak	Sneak	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_snow_shoe	Snow Shoe	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_speed_hack	Speed Hack	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_trident_boost	Trident Boost	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_velocity	Velocity	CLIENT_EXPANSION	Movement	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_air_place	Air Place	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_anti_hunger	Anti Hunger	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_gap	Auto Gap	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_mend	Auto Mend	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_replenish	Auto Replenish	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_respawn	Auto Respawn	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor, Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_break_delay	Break Delay	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_chest_swap	Chest Swap	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_exp_thrower	EXP Thrower	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_fake_player	Fake Player	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_fast_use	Fast Use	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_ghost_hand	Ghost Hand	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_instant_rebreak	Instant Rebreak	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_liquid_interact	Liquid Interact	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_middle_click_extra	Middle Click Extra	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_multitask	Multitask	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_name_protect	Name Protect	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_no_interact	No Interact	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_no_mining_trace	No Mining Trace	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_no_rotate	No Rotate	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_no_status_effects	No Status Effects	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_portals	Portals	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_potion_saver	Potion Saver	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor, Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_reach	Reach	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_rotation	Rotation	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_speed_mine	Speed Mine	CLIENT_EXPANSION	Player	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_anti_blind	Anti Blind	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_anti_wobble	Anti Wobble	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_barrier_esp	Barrier ESP	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_base_finder	Base Finder	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_better_tab	Better Tab	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_better_tooltips	Better Tooltips	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_block_notifier	Block Notifier	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_block_selection	Block Selection	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_blur	Blur	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_boss_stack	Boss Stack	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_breadcrumbs	Breadcrumbs	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_break_indicators	Break Indicators	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_camera_distance	Camera Distance	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_camera_noclip	Camera NoClip	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_cave_finder	Cave Finder	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_chams	Chams	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_chest_esp	Chest ESP	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_city_esp	City ESP	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_entity_owner	Entity Owner	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_esp	ESP	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_health_tags	Health Tags	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_item_esp	Item ESP	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_item_highlight	Item Highlight	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_jump_circles	Jump Circles	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_light_overlay	Light Overlay	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_logout_spots	Logout Spots	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_marker	Marker	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_mob_esp	Mob ESP	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Krypton, Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_mob_spawn_esp	Mob Spawn ESP	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_music_hud	Music HUD	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_new_chunks	New Chunks	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_no_fire_overlay	No Fire Overlay	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_no_fog	No Fog	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_no_hurtcam	No Hurtcam	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_no_overlay	No Overlay	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_no_pumpkin	No Pumpkin	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_no_shield_overlay	No Shield Overlay	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_no_weather	No Weather	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_open_water_esp	Open Water ESP	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_ore_sim	Ore Sim	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_overlay	Overlay	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_pearl_trajectory	Pearl Trajectory	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_player_finder	Player Finder	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_pop_chams	Pop Chams	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_portal_esp	Portal ESP	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_prophunt_esp	Prophunt ESP	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_radar	Radar	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_realhitbox	RealHitBox	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_remote_view	Remote View	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_search	Search	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_trail	Trail	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_true_sight	True Sight	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_tunnel_esp	Tunnel ESP	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_void_esp	Void ESP	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_wall_hack	Wall Hack	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_weather_changer	Weather Changer	CLIENT_EXPANSION	Render	FULL_ONLY	utility_or_render	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_anti_afk	Anti AFK	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_anti_packet_kick	Anti Packet Kick	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_drop	Auto Drop	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_firework	Auto Firework	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_librarian	Auto Librarian	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_loot	Auto Loot	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_steal	Auto Steal	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_switch	Auto Switch	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_tpa	Auto TPA	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_better_beacons	Better Beacons	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_book_bot	Book Bot	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_cord_snapper	Cord Snapper	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_crash_chest	Crash Chest	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_discord_presence	Discord Presence	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_elytra_glide	Elytra Glide	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_feed_aura	Feed Aura	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_inventory_tweaks	Inventory Tweaks	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_item_generator	Item Generator	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_key_pearl	Key Pearl	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_key_wind_charge	Key Wind Charge	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_kill_potion	Kill Potion	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_message_aura	Message Aura	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_mount_bypass	Mount Bypass	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_nocom_crash	NoCom Crash	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_notebot	Notebot	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_notifier	Notifier	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_packet_canceller	Packet Canceller	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_packet_logger	Packet Logger	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_panic	Panic	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_portal_gui	Portal GUI	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_restock	Restock	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_rtp_base_finder	RTP Base Finder	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_server_crasher	Server Crasher	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_server_spoof	Server Spoof	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_skin_protect	Skin Protect	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_sound_blocker	Sound Blocker	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_spam	Spam	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_spawner_protect	Spawner Protect	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_staff_live_tracker	Staff Live Tracker	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: User specification. Feature behavior/settings require independent specification and implementation.
+client_addon_swarm	Swarm	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_throw	Throw	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_too_many_hax	Too Many Hax	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_troll_potion	Troll Potion	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_weather_notifier	Weather Notifier	CLIENT_EXPANSION	Utilities	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton. Feature behavior/settings require independent specification and implementation.
+client_addon_ambience	Ambience	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_anti_cactus	Anti Cactus	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_breed	Auto Breed	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_brewer	Auto Brewer	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_build	Auto Build	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_farm	Auto Farm	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_mine	Auto Mine	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_mount	Auto Mount	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_nametag	Auto Nametag	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_shearer	Auto Shearer	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_sign	Auto Sign	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_auto_smelter	Auto Smelter	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_bonemeal_aura	Bonemeal Aura	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_build_height	Build Height	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_build_random	Build Random	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_collisions	Collisions	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_easy_place	Easy Place	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Anubis. Feature behavior/settings require independent specification and implementation.
+client_addon_ender_chest_farmer	Ender Chest Farmer	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_enderman_look	Enderman Look	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_excavator	Excavator	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_fast_break	Fast Break	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_fast_place	Fast Place	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Krypton, Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_flamethrower	Flamethrower	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_hand_noclip	Hand NoClip	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_highway_builder	Highway Builder	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_instant_bunker	Instant Bunker	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_kaboom	Kaboom	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_liquid_filler	Liquid Filler	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_liquids	Liquids	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_no_ghost_blocks	No Ghost Blocks	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_nuker	Nuker	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_nuker_legit	Nuker Legit	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_packet_mine	Packet Mine	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_scaffold_walk	Scaffold Walk	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_schematic_builder	Schematic Builder	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Anubis. Feature behavior/settings require independent specification and implementation.
+client_addon_spawn_proofer	Spawn Proofer	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_speed_nuker	Speed Nuker	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_stash_finder	Stash Finder	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_template_tool	Template Tool	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_tillaura	Tillaura	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_timer	Timer	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor. Feature behavior/settings require independent specification and implementation.
+client_addon_tree_bot	Tree Bot	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_tunneller	Tunneller	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Wurst. Feature behavior/settings require independent specification and implementation.
+client_addon_vein_miner	Vein Miner	CLIENT_EXPANSION	World	FULL_ONLY	gameplay	catalogued	Recovered module name; source inventory: Meteor, Wurst. Feature behavior/settings require independent specification and implementation.
+void_atmosphere	Atmosphere	VOID_CLIENT	Visuals	BOTH	visual	specified	Cyber, Gray, Violet Aurora; spatial radius, follow-player, world-area and travel modes; fades and blending.
+void_cs2_knife	CS2 Knife	VOID_CLIENT	Visuals	BOTH	cosmetic	specified	Selectable CS2 knife library, finishes and knife-specific inspect animations.
+void_armor_aura	Armor Aura	VOID_CLIENT	Cosmetics	BOTH	visual	specified	Cosmetic cosmic energy aura supports helmet, chestplate, leggings and boots across vanilla and modded armor materials; per-piece controls.
+void_tails	Tails	VOID_CLIENT	Cosmetics	BOTH	cosmetic	specified	3D segmented tails with idle, walk, run and jump animation profiles; attachment, size, colour, physics and texture controls.
+void_pet_studio	Pet Studio	VOID_CLIENT	Cosmetics	BOTH	cosmetic	specified	3D shoulder and ground pets with follow formations, idle, walk, run, sleep and reaction animation profiles.
+void_animated_cape_studio	Animated Cape Studio	VOID_CLIENT	Cosmetics	BOTH	cosmetic	specified	3D animated capes with editable frame sequences, imported assets and motion presets.

@@ -1,0 +1,27 @@
+id	name	collection	category	editions	status	notes
+bunny_left_navigation	Bunny left-navigation section	BUNNY	UI	BOTH	specified	Keep as a separate top-level section; do not merge with Nova.
+bunny_module_search	Module search and Only On filter	BUNNY	UI	BOTH	specified	Search/filter the Bunny module catalogue.
+bunny_hud_editor	Edit HUD and draggable widgets	BUNNY	HUD	BOTH	specified	Preserve widget editor behavior.
+bunny_locker	Locker and cape cards	BUNNY	Cosmetics	BOTH	specified	Cape preview/equip UI; online/account behavior not assumed.
+bunny_texture_packs	Texture Packs library	BUNNY	Visuals	BOTH	specified	Keep separate from the module list if source UI does so.
+bunny_majestic_skies	Majestic Skies preset	BUNNY	Sky	BOTH	specified	Additive selectable sky preset.
+bunny_respawn_anchor_hud	Respawn Anchor Practice HUD preset	BUNNY	HUD	BOTH	specified	Preset only; preserve existing HUDs.
+bunny_borderless_fullscreen	Borderless Fullscreen	BUNNY	Display	BOTH	specified	Show the entire game view; no crop; restore previous display settings when disabled.
+nova_dynamic_island	Nova Dynamic Island	NOVA	HUD	BOTH	specified	Top-center time/client/FPS/ping/CPS/XYZ/connection status.
+nova_profile_manager	Nova profile/config manager	NOVA	Profiles	BOTH	specified	Create, apply by code, paste, load, delete, active profile.
+nova_waypoint_manager	Nova waypoint manager	NOVA	World	BOTH	specified	Loot/Base/Danger presets, custom names/colors/icons, active/saved lists and expiry.
+nova_hud_visual_editor	Nova HUD visual editor	NOVA	HUD	BOTH	specified	Draggable widgets, grid, save/discard/reset draft and layout options.
+nova_status_slots	Nova HUD stat slots	NOVA	HUD	BOTH	specified	FPS, XYZ, HP, AR, PING, SPD, BIOME, TPS and CPS.
+nova_hotkeys	Nova hotkey defaults	NOVA	Controls	BOTH	specified	Menu N; W Editor J; Zoom C; Spotify B; Widgets U; Waypoints M; Scoreboard Right Shift.
+void_client_branding	VOID CLIENT product branding	CORE	UI	BOTH	specified	Rename title screen, GUI, metadata, notifications and distributable names; preserve compatible internal setting keys.
+void_client_reference_gui	Two-column module browser and settings panels	CORE	UI	BOTH	specified	Search, category sidebar, module descriptions, toggles, individual detailed settings panels and blurred gameplay backdrop.
+void_client_cs2_knife	CS2 Knife	CORE	Cosmetics	BOTH	specified	Selectable CS2 knife types, inspect/idle/return animations, Butterfly flips, Karambit spins, finishes/camos, position/scale/rotation and inspect keybind; asset catalogue must be verified.
+void_client_atmosphere	Atmosphere module	CORE	Visuals	BOTH	specified	World/colour modes, radius, planet, sky lights, sky grid, shooting stars, star amount, floating cubes, bloom and saved presets.
+void_client_atmosphere_cyber	Cyber atmosphere preset	CORE	Sky	BOTH	specified	Selectable Cyber preset; customizable colors, effects and spatial application.
+void_client_atmosphere_gray	Gray atmosphere preset	CORE	Sky	BOTH	specified	Selectable monochrome Gray preset; customizable colors, effects and spatial application.
+void_client_atmosphere_spatial	Atmosphere spatial controls	CORE	Visuals	BOTH	specified	Around-player radius, follow-player, fixed world-area, travel/region application, fade distance and blending.
+void_client_lyrics_world	Spotify world-space lyrics	CORE	HUD	BOTH	specified	Lyrics render in front of blocks with configurable fonts, colors, size, placement, spacing, movement, opacity, glow, outline and animation.
+void_client_emote_studio	Emote and animation studio	CORE	Cosmetics	BOTH	specified	Selectable emotes, group poses, animation timing/speed, movement, flip/return, wings, particles, trails and colors.
+void_client_keybind_widgets	Draggable keybind HUD widgets	CORE	HUD	BOTH	specified	Live module/key display, independent widget visibility, layout, fonts, colors, opacity, borders and glow.
+STAGE14	3D cosmetic rig foundation	BOTH	Renderer-neutral six-family rig/animation scaffolding; detailed models and game renderer integration pending
+STAGE15	Cosmetic render bridge	BOTH	Attachment packets, animation transforms, mesh cache, visibility and distance culling; Minecraft renderer integration pending

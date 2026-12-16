@@ -1,0 +1,4 @@
+Copyright (c) 2026. All rights reserved.
+
+This source project is provided to the project owner for development. Do not redistribute the project or derived builds without the owner's permission.
+Minecraft is a trademark of Microsoft/Mojang. Fabric is an independent modding toolchain and is not affiliated with Microsoft/Mojang.

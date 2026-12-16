@@ -1,0 +1,198 @@
+{
+  "project": "VOID CLIENT",
+  "minecraft": "26.3",
+  "java": 25,
+  "loader": "0.19.5",
+  "loom": "1.17.21",
+  "gradle": "9.6.0",
+  "fabric_api": "0.161.0+26.3",
+  "source_files": 41,
+  "module_entries": 568,
+  "nova_entries": 42,
+  "bunny_entries": 141,
+  "nova_bunny_all_available_in_both_editions": true,
+  "implementation_status": "Stage 23 adds bounded PNG chunk/CRC validation and a deterministic CPU-side cosmetic texture atlas compositor. GPU upload, shader/material binding, in-game studio screens, Minecraft/Fabric cosmetic rendering, Java 25 Fabric builds and in-game tests remain pending.",
+  "build_status": "Not compiled as a Fabric mod or game-tested; standalone Java 21 cosmetic checks pass. Environment lacks Java 25 and installed Gradle.",
+  "project_feature_specs_added": 13,
+  "latest_stage": 23,
+  "stage_16": {
+    "status": "source_complete",
+    "cosmetic_model_families": [
+      "knife",
+      "tail",
+      "cape",
+      "wings",
+      "pet",
+      "charm"
+    ],
+    "minecraft_renderer_integration": "not_implemented",
+    "runtime_tested": false
+  },
+  "stage_17": {
+    "status": "source_complete",
+    "knife_variants": [
+      "butterfly",
+      "karambit",
+      "m9_bayonet",
+      "bayonet",
+      "gut_knife",
+      "talon"
+    ],
+    "pet_species": [
+      "penguin",
+      "parrot",
+      "baby_dragon",
+      "cat",
+      "dog",
+      "fox",
+      "rabbit"
+    ],
+    "finish_presets": [
+      "factory",
+      "matte",
+      "chrome",
+      "neon",
+      "holographic",
+      "carbon",
+      "festive"
+    ],
+    "uv_coordinates": "planar_uv_ready_not_atlas_packed",
+    "minecraft_renderer_integration": "not_implemented",
+    "runtime_tested": false
+  },
+  "stage_18": {
+    "status": "source_complete",
+    "pet_species_behaviors": [
+      "idle",
+      "follow_walk",
+      "follow_run",
+      "sleep",
+      "look_at_player",
+      "play"
+    ],
+    "cape_and_tail_motion": [
+      "idle",
+      "walk",
+      "run",
+      "jump",
+      "fall",
+      "glide"
+    ],
+    "seasonal_accessories": [
+      "christmas_hat",
+      "winter_antlers",
+      "easter_bunny_ears",
+      "pumpkin_cap",
+      "valentine_heart",
+      "summer_sun_hat",
+      "winter_earmuffs"
+    ],
+    "christmas_hat_animation": "bob_tilt_dangling_tip_pose_channels",
+    "minecraft_renderer_integration": "not_implemented",
+    "runtime_tested": false
+  },
+  "stage_19": {
+    "status": "source_complete",
+    "pet_group_limit": {
+      "minimum": 1,
+      "maximum": 32
+    },
+    "formations": [
+      "line",
+      "triangle",
+      "circle",
+      "random_stable_per_pet"
+    ],
+    "attachment_anchors": [
+      "first_person_hand",
+      "third_person_hand",
+      "back",
+      "left_shoulder",
+      "right_shoulder",
+      "waist",
+      "head",
+      "world_follow"
+    ],
+    "placement": "local_renderer_neutral_yaw_aware",
+    "minecraft_renderer_integration": "not_implemented",
+    "runtime_tested": false
+  },
+  "stage_20": {
+    "status": "source_complete",
+    "pet_profiles": "up_to_32_with_three_presets_and_versioned_codec",
+    "cape_timeline": [
+      "loop",
+      "once",
+      "ping_pong"
+    ],
+    "minecraft_renderer_integration": "not_implemented",
+    "runtime_tested": false
+  },
+  "stage_21": {
+    "status": "source_complete",
+    "pet_editor_operations": [
+      "open",
+      "select",
+      "add",
+      "remove_selected",
+      "set_formation",
+      "set_spacing",
+      "set_rotate_with_player",
+      "export",
+      "mark_saved"
+    ],
+    "cape_texture_validation": {
+      "format": "PNG",
+      "max_bytes": 4194304,
+      "max_dimensions": [
+        1024,
+        1024
+      ],
+      "safe_resource_ids": true,
+      "sha256_fingerprint": true,
+      "full_png_decode": "not_implemented"
+    },
+    "minecraft_renderer_integration": "not_implemented",
+    "runtime_tested": false
+  },
+  "stage_22": {
+    "status": "source_complete",
+    "cape_editor_operations": [
+      "open",
+      "select",
+      "add",
+      "replace_selected",
+      "remove_selected",
+      "move",
+      "set_playback",
+      "preview",
+      "mark_saved"
+    ],
+    "cosmetic_atlas_planner": {
+      "deterministic_material_slots": true,
+      "power_of_two_slot_and_atlas": true,
+      "padding_aware_uv_mapping": true,
+      "repeat_wrapping": true,
+      "safe_resource_ids": true,
+      "pixel_composition": "not_implemented",
+      "gpu_upload": "not_implemented"
+    },
+    "minecraft_renderer_integration": "not_implemented",
+    "runtime_tested": false
+  },
+  "stage_23": {
+    "status": "source_complete",
+    "cosmetic_atlas_baker": {
+      "bounded_png_decode": true,
+      "png_chunk_crc_validation": true,
+      "deterministic_atlas_composition": true,
+      "aspect_preserving_scaling": true,
+      "edge_texel_padding_extrusion": true,
+      "returns_argb_image_and_asset_metadata": true,
+      "gpu_upload": "not_implemented",
+      "shader_material_binding": "not_implemented"
+    },
+    "minecraft_renderer_integration": "not_implemented",
+    "runtime_tested": false
+  }
+}

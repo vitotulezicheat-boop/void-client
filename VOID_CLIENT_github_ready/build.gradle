@@ -1,0 +1,110 @@
+plugins {
+    id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+group = project.maven_group
+version = project.mod_version
+
+base {
+    archivesName = project.archives_base_name
+}
+
+repositories {
+    maven { url = 'https://maven.fabricmc.net/' }
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+    withSourcesJar()
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 25
+    options.encoding = 'UTF-8'
+}
+
+// Minecraft 26.3 uses the unobfuscated Loom plugin. The two distributable jars
+// share the same source tree but carry distinct mod IDs and client entrypoints.
+def fullMetadata = layout.buildDirectory.file('generated/metadata/full/fabric.mod.json')
+def visualsMetadata = layout.buildDirectory.file('generated/metadata/visuals/fabric.mod.json')
+
+def writeMetadata = { File target, String modId, String displayName, String entrypoint ->
+    target.parentFile.mkdirs()
+    def metadata = [
+        schemaVersion: 1,
+        id: modId,
+        version: project.version.toString(),
+        name: displayName,
+        description: 'VOID CLIENT for Minecraft Java 26.3. See README for implementation status.',
+        environment: 'client',
+        entrypoints: [client: [entrypoint]],
+        depends: [
+            fabricloader: ">=${project.loader_version}",
+            minecraft: "~${project.minecraft_version}",
+            java: '>=25',
+            'fabric-api': ">=${project.fabric_api_version}"
+        ]
+    ]
+    target.text = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(metadata)) + '\n'
+}
+
+tasks.register('generateFullMetadata') {
+    outputs.file(fullMetadata)
+    doLast {
+        writeMetadata(fullMetadata.get().asFile, 'void_client_full', 'VOID CLIENT - FULL', 'dev.ultimatelarp.client.FullClientEntrypoint')
+    }
+}
+
+tasks.register('generateVisualsMetadata') {
+    outputs.file(visualsMetadata)
+    doLast {
+        writeMetadata(visualsMetadata.get().asFile, 'void_client_visuals', 'VOID CLIENT - VISUALS', 'dev.ultimatelarp.client.VisualsClientEntrypoint')
+    }
+}
+
+tasks.register('fullJar', Jar) {
+    dependsOn tasks.named('classes'), tasks.named('generateFullMetadata')
+    archiveClassifier.set('full')
+    from sourceSets.main.output
+    from(fullMetadata) {
+        rename { 'fabric.mod.json' }
+    }
+}
+
+tasks.register('visualsJar', Jar) {
+    dependsOn tasks.named('classes'), tasks.named('generateVisualsMetadata')
+    archiveClassifier.set('visuals')
+    from sourceSets.main.output
+    from(visualsMetadata) {
+        rename { 'fabric.mod.json' }
+    }
+}
+
+tasks.register('buildFull') {
+    group = 'build'
+    description = 'Builds the FULL edition JAR.'
+    dependsOn tasks.named('fullJar')
+}
+
+tasks.register('buildVisuals') {
+    group = 'build'
+    description = 'Builds the VISUALS edition JAR.'
+    dependsOn tasks.named('visualsJar')
+}
+
+tasks.named('jar') {
+    enabled = false // Only the edition-specific jars are distributable.
+}
+
+tasks.named('assemble') {
+    dependsOn tasks.named('fullJar'), tasks.named('visualsJar')
+}
