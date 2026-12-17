@@ -17,7 +17,7 @@ public final class VisualsGameTest implements FabricClientGameTest {
     @Override
     public void runTest(ClientGameTestContext context) {
         try (TestSingleplayerContext world = context.worldBuilder().create()) {
-            world.getClientWorld().waitForChunksRender();
+            world.getClientLevel().waitForChunksRender();
             world.getServer().runCommand("time set 13000");
             world.getServer().runCommand("give @a minecraft:netherite_sword");
             context.waitTicks(40);
