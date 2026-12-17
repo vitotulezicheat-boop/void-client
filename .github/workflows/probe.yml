@@ -23,7 +23,7 @@ jobs:
           for j in $(cat jars.txt); do unzip -Z1 "$j" '*.class' 2>/dev/null; done | sort -u > classes.txt
           while read -r pat; do
             case "$pat" in
-              ls:*) echo "=== $pat"; grep -E "${pat#ls:}" classes.txt | grep -v '\$' | head -150 ;;
-              *) echo "=== $pat"; javap -p -cp "$CP" "$pat" ;;
+              ls:*) echo "=== $pat"; grep -E "${pat#ls:}" classes.txt | grep -v '\$' | head -150 || true ;;
+              *) echo "=== $pat"; javap -p -cp "$CP" "$pat" | grep -v lambda || true ;;
             esac
           done < .github/probe.txt
