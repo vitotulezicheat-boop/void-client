@@ -12,10 +12,10 @@ import com.chunkvision.advchunkvis.inspect.ChunkInspectionData;
 import com.chunkvision.advchunkvis.perf.ChunkDataCache;
 import com.chunkvision.advchunkvis.waypoint.Waypoint;
 import com.chunkvision.advchunkvis.waypoint.WaypointManager;
-import net.minecraft.minecraft.gui.GuiGraphicsExtractor;
-import net.minecraft.minecraft.gui.screens.Screen;
-import net.minecraft.minecraft.gui.components.Button;
-import net.minecraft.minecraft.gui.components.CycleButton;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.client.gui.components.Button;
+import net.minecraft.client.gui.components.CycleButton;
 import net.minecraft.network.chat.Component;
 
 import java.util.List;
@@ -201,7 +201,7 @@ public class AdvChunkVisScreen extends Screen {
 		int x = width / 2 - 150;
 		int y = top + 20;
 
-		addRenderableWidget(Button.builder(Component.literal("Select ChunkAccess Under Crosshair"), b -> {
+		addRenderableWidget(Button.builder(Component.literal("Select Chunk Under Crosshair"), b -> {
 			if (minecraft != null) {
 				AdvChunkVisClient.selectionManager().selectUnderCrosshair(minecraft);
 			}
@@ -501,7 +501,7 @@ public class AdvChunkVisScreen extends Screen {
 		y += 30;
 		addRenderableWidget(Button.builder(Component.literal("Open Controls (Keybindings)"), b -> {
 			if (minecraft != null) {
-				minecraft.gui.setScreen(new net.minecraft.minecraft.gui.screens.options.controls.KeyBindsScreen(this, minecraft.options));
+				minecraft.gui.setScreen(new net.minecraft.client.gui.screens.options.controls.KeyBindsScreen(this, minecraft.options));
 			}
 		}).bounds(x, y, w, 20).build());
 		y += 24;
