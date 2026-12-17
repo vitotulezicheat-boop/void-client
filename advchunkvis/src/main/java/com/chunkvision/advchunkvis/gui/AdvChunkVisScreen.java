@@ -83,7 +83,7 @@ public class AdvChunkVisScreen extends Screen {
 
 	private void switchTab(ModTab tab) {
 		this.activeTab = tab;
-		clearChildren();
+		clearWidgets();
 		buildTabBar();
 		buildActiveTabContent();
 	}

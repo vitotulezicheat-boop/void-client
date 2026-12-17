@@ -21,7 +21,8 @@ import java.util.List;
  */
 public final class ModKeybindings {
 
-	private static final String CATEGORY = "key.advchunkvis.category";
+	private static final KeyMapping.Category CATEGORY =
+			KeyMapping.Category.register(net.minecraft.resources.Identifier.fromNamespaceAndPath("advchunkvis", "main"));
 
 	public static KeyMapping toggleOverlay;
 	public static KeyMapping openGui;
@@ -34,53 +35,53 @@ public final class ModKeybindings {
 	}
 
 	public static void register() {
-		toggleOverlay = KeyMappingHelper.registerKeyBinding(new KeyMapping(
-				"key.advchunkvis.toggle_overlay", InputConstants.Type.KEYSYM, InputConstants.GLFW_KEY_APOSTROPHE, CATEGORY));
-		openGui = KeyMappingHelper.registerKeyBinding(new KeyMapping(
-				"key.advchunkvis.open_gui", InputConstants.Type.KEYSYM, InputConstants.GLFW_KEY_RIGHT_BRACKET, CATEGORY));
-		addWaypoint = KeyMappingHelper.registerKeyBinding(new KeyMapping(
-				"key.advchunkvis.add_waypoint", InputConstants.Type.KEYSYM, InputConstants.GLFW_KEY_B, CATEGORY));
-		cycleStyle = KeyMappingHelper.registerKeyBinding(new KeyMapping(
-				"key.advchunkvis.cycle_style", InputConstants.Type.KEYSYM, InputConstants.GLFW_KEY_UNKNOWN, CATEGORY));
-		selectChunk = KeyMappingHelper.registerKeyBinding(new KeyMapping(
-				"key.advchunkvis.select_chunk", InputConstants.Type.KEYSYM, InputConstants.GLFW_KEY_UNKNOWN, CATEGORY));
-		toggleLabels = KeyMappingHelper.registerKeyBinding(new KeyMapping(
-				"key.advchunkvis.toggle_labels", InputConstants.Type.KEYSYM, InputConstants.GLFW_KEY_UNKNOWN, CATEGORY));
+		toggleOverlay = KeyMappingHelper.registerKeyMapping(new KeyMapping(
+				"key.advchunkvis.toggle_overlay", InputConstants.Type.KEYBOARD, InputConstants.KEY_APOSTROPHE, CATEGORY));
+		openGui = KeyMappingHelper.registerKeyMapping(new KeyMapping(
+				"key.advchunkvis.open_gui", InputConstants.Type.KEYBOARD, InputConstants.KEY_RBRACKET, CATEGORY));
+		addWaypoint = KeyMappingHelper.registerKeyMapping(new KeyMapping(
+				"key.advchunkvis.add_waypoint", InputConstants.Type.KEYBOARD, InputConstants.KEY_B, CATEGORY));
+		cycleStyle = KeyMappingHelper.registerKeyMapping(new KeyMapping(
+				"key.advchunkvis.cycle_style", InputConstants.Type.KEYBOARD, -1, CATEGORY));
+		selectChunk = KeyMappingHelper.registerKeyMapping(new KeyMapping(
+				"key.advchunkvis.select_chunk", InputConstants.Type.KEYBOARD, -1, CATEGORY));
+		toggleLabels = KeyMappingHelper.registerKeyMapping(new KeyMapping(
+				"key.advchunkvis.toggle_labels", InputConstants.Type.KEYBOARD, -1, CATEGORY));
 	}
 
 	/** Called once per client tick from the main mod entrypoint. */
 	public static void pollAllAndHandle(Minecraft client) {
 		ModConfig config = AdvChunkVisClient.config();
 
-		while (toggleOverlay.wasPressed()) {
+		while (toggleOverlay.consumeClick()) {
 			config.overlayEnabled = !config.overlayEnabled;
 			ConfigManager.save();
 			notify(client, config.overlayEnabled ? "ChunkAccess overlay enabled" : "ChunkAccess overlay disabled");
 		}
 
-		while (openGui.wasPressed()) {
-			client.setScreen(new AdvChunkVisScreen(null));
+		while (openGui.consumeClick()) {
+			client.gui.setScreen(new AdvChunkVisScreen(null));
 		}
 
-		while (addWaypoint.wasPressed()) {
+		while (addWaypoint.consumeClick()) {
 			handleAddWaypoint(client);
 		}
 
-		while (cycleStyle.wasPressed()) {
+		while (cycleStyle.consumeClick()) {
 			config.borderStyle = config.borderStyle.next();
 			ConfigManager.save();
 			notify(client, "Border style: " + config.borderStyle.name());
 		}
 
-		while (selectChunk.wasPressed()) {
+		while (selectChunk.consumeClick()) {
 			AdvChunkVisClient.selectionManager().selectUnderCrosshair(client);
 			var chunk = AdvChunkVisClient.selectionManager().primary();
 			if (chunk != null) {
-				notify(client, Component.translatable("advchunkvis.message.chunk_selected", chunk.x, chunk.z).getString());
+				notify(client, Component.translatable("advchunkvis.message.chunk_selected", chunk.x(), chunk.z()).getString());
 			}
 		}
 
-		while (toggleLabels.wasPressed()) {
+		while (toggleLabels.consumeClick()) {
 			config.renderLabels = !config.renderLabels;
 			ConfigManager.save();
 			notify(client, config.renderLabels ? "ChunkAccess labels enabled" : "ChunkAccess labels disabled");
@@ -88,10 +89,10 @@ public final class ModKeybindings {
 	}
 
 	private static void handleAddWaypoint(Minecraft client) {
-		if (client.player == null || client.world == null) {
+		if (client.player == null || client.level == null) {
 			return;
 		}
-		String dimId = client.world.getRegistryKey().getValue().toString();
+		String dimId = client.level.dimension().identifier().toString();
 		int x = client.player.getBlockX();
 		int y = client.player.getBlockY();
 		int z = client.player.getBlockZ();
@@ -106,7 +107,7 @@ public final class ModKeybindings {
 
 	private static void notify(Minecraft client, String message) {
 		if (client.player != null) {
-			client.player.sendMessage(Component.literal("[ChunkVis] " + message), true);
+			client.player.sendOverlayMessage(Component.literal("[ChunkVis] " + message));
 		}
 	}
 }

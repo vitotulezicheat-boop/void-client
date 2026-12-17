@@ -77,20 +77,20 @@ public class WorldInspectionService {
 	 * refresh in the background when stale or missing).
 	 */
 	public ChunkInspectionData getOrSample(Minecraft client, int chunkX, int chunkZ, ModConfig config) {
-		ClientLevel world = client.world;
+		ClientLevel world = client.level;
 		if (world == null) {
 			return null;
 		}
-		String dimensionId = world.getRegistryKey().getValue().toString();
+		String dimensionId = world.dimension().identifier().toString();
 		int dimHash = dimensionId.hashCode();
 		long key = ChunkDataCache.key(chunkX, chunkZ, dimHash);
 
 		ChunkInspectionData cached = cache.get(key);
 
-		boolean chunkLoaded = world.getChunkManager().isChunkLoaded(chunkX, chunkZ);
+		boolean chunkLoaded = world.hasChunk(chunkX, chunkZ);
 		long freshnessWindow = 20L * config.effectiveSampleIntervalTicks() * 4L;
 		boolean stale = cached == null
-				|| (world.getTime() - cached.sampledAtTick) > freshnessWindow
+				|| (world.getGameTime() - cached.sampledAtTick) > freshnessWindow
 				|| cached.loaded != chunkLoaded;
 
 		if (stale && chunkLoaded && config.performanceProfile.deepAnalysis) {
@@ -99,7 +99,7 @@ public class WorldInspectionService {
 			// We've never seen this chunk loaded - record a lightweight
 			// "unloaded" placeholder synchronously; this is cheap (no
 			// block access) so it's fine on the render thread.
-			ChunkInspectionData placeholder = new ChunkInspectionData(chunkX, chunkZ, dimensionId, world.getTime());
+			ChunkInspectionData placeholder = new ChunkInspectionData(chunkX, chunkZ, dimensionId, world.getGameTime());
 			placeholder.loaded = false;
 			placeholder.everExplored = everExploredKeys.contains(key);
 			cache.put(key, placeholder);
@@ -149,7 +149,7 @@ public class WorldInspectionService {
 		long key = ChunkDataCache.key(chunkX, chunkZ, dimensionId.hashCode());
 		everExploredKeys.add(key);
 
-		ChunkInspectionData data = new ChunkInspectionData(chunkX, chunkZ, dimensionId, world.getTime());
+		ChunkInspectionData data = new ChunkInspectionData(chunkX, chunkZ, dimensionId, world.getGameTime());
 		data.loaded = true;
 		data.everExplored = true;
 
@@ -172,7 +172,7 @@ public class WorldInspectionService {
 				int worldX = baseX + ix;
 				int worldZ = baseZ + iz;
 
-				int surfaceY = chunk.sampleHeightmap(Heightmap.Type.WORLD_SURFACE, ix, iz);
+				int surfaceY = chunk.getHeight(Heightmap.Types.WORLD_SURFACE, ix, iz);
 				if (gi < gridSize && gj < gridSize) {
 					heightGrid[gi][gj] = surfaceY;
 				}
@@ -183,8 +183,8 @@ public class WorldInspectionService {
 
 				if (config.showBiomeInfo) {
 					Holder<Biome> biomeEntry = world.getBiome(new BlockPos(worldX, surfaceY, worldZ));
-					String biomeId = biomeEntry.getKey()
-							.map(k -> k.getValue().toString())
+					String biomeId = biomeEntry.unwrapKey()
+							.map(k -> k.identifier().toString())
 							.orElse("unknown");
 					biomeCounts.merge(biomeId, 1, Integer::sum);
 				}
@@ -192,7 +192,7 @@ public class WorldInspectionService {
 				if (config.showBlockDistribution) {
 					BlockPos surfacePos = new BlockPos(worldX, surfaceY - 1, worldZ);
 					String blockId = chunk.getBlockState(surfacePos).getBlock()
-							.getTranslationKey()
+							.getDescriptionId()
 							.replace("block.minecraft.", "minecraft:");
 					blockCounts.merge(blockId, 1, Integer::sum);
 					data.totalBlocksSampled++;
@@ -245,10 +245,10 @@ public class WorldInspectionService {
 
 	/** True if the given chunk position is currently loaded client-side. */
 	public static boolean isLoaded(ClientLevel world, int chunkX, int chunkZ) {
-		return world.getChunkManager().isChunkLoaded(chunkX, chunkZ);
+		return world.hasChunk(chunkX, chunkZ);
 	}
 
 	public static ChunkPos toChunkPos(BlockPos pos) {
-		return new ChunkPos(pos);
+		return ChunkPos.containing(pos);
 	}
 }

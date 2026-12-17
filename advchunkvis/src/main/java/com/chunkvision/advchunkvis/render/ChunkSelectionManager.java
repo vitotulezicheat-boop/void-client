@@ -36,7 +36,7 @@ public class ChunkSelectionManager {
 			}
 			selected.add(key);
 			primary = new ChunkPos(chunkX, chunkZ);
-		} else if (primary != null && primary.x == chunkX && primary.z == chunkZ) {
+		} else if (primary != null && primary.x() == chunkX && primary.z() == chunkZ) {
 			primary = selected.isEmpty() ? null : unpackFirst();
 		}
 	}
@@ -70,14 +70,14 @@ public class ChunkSelectionManager {
 			return;
 		}
 		BlockPos pos;
-		HitResult hit = client.crosshairTarget;
+		HitResult hit = client.hitResult;
 		if (hit instanceof BlockHitResult blockHit && hit.getType() == HitResult.Type.BLOCK) {
 			pos = blockHit.getBlockPos();
 		} else {
-			pos = client.player.getBlockPos();
+			pos = client.player.blockPosition();
 		}
-		ChunkPos chunkPos = new ChunkPos(pos);
-		selectExclusive(chunkPos.x, chunkPos.z);
+		ChunkPos chunkPos = ChunkPos.containing(pos);
+		selectExclusive(chunkPos.x(), chunkPos.z());
 	}
 
 	private static long pack(int x, int z) {
