@@ -9,17 +9,17 @@ import com.chunkvision.advchunkvis.util.ColorUtil;
 import com.chunkvision.advchunkvis.waypoint.Waypoint;
 import com.mojang.blaze3d.systems.RenderSystem;
 import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderContext;
-import net.minecraft.client.MinecraftClient;
-import net.minecraft.client.font.TextRenderer;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.Font;
 import net.minecraft.client.render.Camera;
 import net.minecraft.client.render.VertexConsumerProvider;
 import net.minecraft.client.util.math.MatrixStack;
-import net.minecraft.text.Text;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.ChunkPos;
-import net.minecraft.util.math.MathHelper;
+import net.minecraft.network.chat.Component;
+import net.minecraft.core.BlockPos;
+import net.minecraft.world.level.ChunkPos;
+import net.minecraft.util.Mth;
 import net.minecraft.util.math.Matrix4f;
-import net.minecraft.util.math.Vec3d;
+import net.minecraft.world.phys.Vec3;
 
 import java.util.List;
 
@@ -40,7 +40,7 @@ public class ChunkBorderRenderer {
 	private final LineBatch lineBatch = new LineBatch();
 
 	public void render(WorldRenderContext context) {
-		MinecraftClient client = MinecraftClient.getInstance();
+		Minecraft client = Minecraft.getInstance();
 		if (client.player == null || client.world == null) {
 			return;
 		}
@@ -50,7 +50,7 @@ public class ChunkBorderRenderer {
 		}
 
 		Camera camera = context.camera();
-		Vec3d camPos = camera.getPos();
+		Vec3 camPos = camera.getPos();
 		MatrixStack matrices = context.matrixStack();
 		if (matrices == null) {
 			return;
@@ -94,8 +94,8 @@ public class ChunkBorderRenderer {
 		}
 	}
 
-	private void renderChunkBorder(MinecraftClient client, ModConfig config, MatrixStack matrices,
-									int cx, int cz, ChunkPos playerChunk, Vec3d camPos) {
+	private void renderChunkBorder(Minecraft client, ModConfig config, MatrixStack matrices,
+									int cx, int cz, ChunkPos playerChunk, Vec3 camPos) {
 		ChunkInspectionData data = AdvChunkVisClient.inspectionService()
 				.getOrSample(client, cx, cz, config);
 
@@ -139,7 +139,7 @@ public class ChunkBorderRenderer {
 		}
 	}
 
-	private double estimateRenderHeight(MinecraftClient client, ChunkInspectionData data, int cx, int cz) {
+	private double estimateRenderHeight(Minecraft client, ChunkInspectionData data, int cx, int cz) {
 		if (data != null && data.loaded) {
 			return data.avgSurfaceHeight;
 		}
@@ -242,7 +242,7 @@ public class ChunkBorderRenderer {
 		}
 	}
 
-	private void renderWaypointBeams(MinecraftClient client, ModConfig config, Vec3d camPos) {
+	private void renderWaypointBeams(Minecraft client, ModConfig config, Vec3 camPos) {
 		if (client.player == null) {
 			return;
 		}
@@ -266,9 +266,9 @@ public class ChunkBorderRenderer {
 		lineBatch.end(null);
 	}
 
-	private void renderLabels(WorldRenderContext context, MinecraftClient client, ModConfig config,
-							   ChunkPos playerChunk, int radius, Vec3d camPos) {
-		TextRenderer textRenderer = client.textRenderer;
+	private void renderLabels(WorldRenderContext context, Minecraft client, ModConfig config,
+							   ChunkPos playerChunk, int radius, Vec3 camPos) {
+		Font textRenderer = client.textRenderer;
 		VertexConsumerProvider.Immediate immediate = client.getBufferBuilders().getEntityVertexConsumers();
 		MatrixStack matrices = context.matrixStack();
 		if (matrices == null) {
@@ -288,7 +288,7 @@ public class ChunkBorderRenderer {
 					continue;
 				}
 
-				Text label = Text.literal(cx + ", " + cz);
+				Component label = Component.literal(cx + ", " + cz);
 				renderBillboardText(matrices, immediate, textRenderer, label, labelX, groundY + 0.6, labelZ, camPos);
 			}
 		}
@@ -300,9 +300,9 @@ public class ChunkBorderRenderer {
 		immediate.draw();
 	}
 
-	private void renderWaypointLabels(MinecraftClient client, ModConfig config, MatrixStack matrices,
-									   VertexConsumerProvider.Immediate immediate, TextRenderer textRenderer,
-									   Vec3d camPos) {
+	private void renderWaypointLabels(Minecraft client, ModConfig config, MatrixStack matrices,
+									   VertexConsumerProvider.Immediate immediate, Font textRenderer,
+									   Vec3 camPos) {
 		if (client.player == null) {
 			return;
 		}
@@ -322,16 +322,16 @@ public class ChunkBorderRenderer {
 			if (config.waypointShowDistance) {
 				sb.append(" (").append((int) dist).append("m)");
 			}
-			renderBillboardText(matrices, immediate, textRenderer, Text.literal(sb.toString()),
+			renderBillboardText(matrices, immediate, textRenderer, Component.literal(sb.toString()),
 					wp.x + 0.5, wp.y + 1.2, wp.z + 0.5, camPos);
 		}
 	}
 
 	private void renderBillboardText(MatrixStack matrices, VertexConsumerProvider.Immediate immediate,
-									  TextRenderer textRenderer, Text text, double x, double y, double z, Vec3d camPos) {
+									  Font textRenderer, Component text, double x, double y, double z, Vec3 camPos) {
 		matrices.push();
 		matrices.translate(x - camPos.x, y - camPos.y, z - camPos.z);
-		matrices.multiply(MinecraftClient.getInstance().gameRenderer.getCamera().getRotation());
+		matrices.multiply(Minecraft.getInstance().gameRenderer.getCamera().getRotation());
 		matrices.scale(-0.025f, -0.025f, 0.025f);
 
 		float width = textRenderer.getWidth(text);
@@ -339,11 +339,11 @@ public class ChunkBorderRenderer {
 
 		Matrix4f positionMatrix = matrices.peek().getPositionMatrix();
 		textRenderer.draw(text, 0, 0, 0xFFFFFF, false, positionMatrix, immediate,
-				TextRenderer.TextLayerType.SEE_THROUGH, 0x40000000, 0xF000F0);
+				Font.TextLayerType.SEE_THROUGH, 0x40000000, 0xF000F0);
 		matrices.pop();
 	}
 
-	private double estimateGroundForLabel(MinecraftClient client, int cx, int cz) {
+	private double estimateGroundForLabel(Minecraft client, int cx, int cz) {
 		ChunkInspectionData data = AdvChunkVisClient.chunkCache()
 				.get(com.chunkvision.advchunkvis.perf.ChunkDataCache.key(cx, cz,
 						client.world.getRegistryKey().getValue().toString().hashCode()));

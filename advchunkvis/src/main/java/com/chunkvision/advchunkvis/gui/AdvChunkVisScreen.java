@@ -12,18 +12,18 @@ import com.chunkvision.advchunkvis.inspect.ChunkInspectionData;
 import com.chunkvision.advchunkvis.perf.ChunkDataCache;
 import com.chunkvision.advchunkvis.waypoint.Waypoint;
 import com.chunkvision.advchunkvis.waypoint.WaypointManager;
-import net.minecraft.client.gui.DrawContext;
-import net.minecraft.client.gui.screen.Screen;
-import net.minecraft.client.gui.widget.ButtonWidget;
-import net.minecraft.client.gui.widget.CyclingButtonWidget;
-import net.minecraft.text.Text;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.client.gui.components.Button;
+import net.minecraft.client.gui.components.CycleButton;
+import net.minecraft.network.chat.Component;
 
 import java.util.List;
 import java.util.Map;
 
 /**
  * The single premium dark-purple/black GUI, with the eight tabs
- * called for: Dashboard, Chunk Visualizer, Chunk Inspector, World
+ * called for: Dashboard, ChunkAccess Visualizer, ChunkAccess Inspector, World
  * Information, Rendering, Waypoints, Performance, Advanced Settings.
  *
  * All widgets read from and write directly to the live
@@ -43,7 +43,7 @@ public class AdvChunkVisScreen extends Screen {
 	private int renderingColorsTop = -1;
 
 	public AdvChunkVisScreen(Screen parent) {
-		super(Text.translatable("advchunkvis.gui.title"));
+		super(Component.translatable("advchunkvis.gui.title"));
 		this.parent = parent;
 	}
 
@@ -112,13 +112,13 @@ public class AdvChunkVisScreen extends Screen {
 		}));
 		y += 30;
 
-		addDrawableChild(ButtonWidget.builder(Text.literal("Open Full Visualizer Settings"), b -> switchTab(ModTab.VISUALIZER))
+		addDrawableChild(Button.builder(Component.literal("Open Full Visualizer Settings"), b -> switchTab(ModTab.VISUALIZER))
 				.dimensions(colX, y, 300, 20).build());
 		y += 24;
-		addDrawableChild(ButtonWidget.builder(Text.literal("Manage Waypoints"), b -> switchTab(ModTab.WAYPOINTS))
+		addDrawableChild(Button.builder(Component.literal("Manage Waypoints"), b -> switchTab(ModTab.WAYPOINTS))
 				.dimensions(colX, y, 300, 20).build());
 		y += 24;
-		addDrawableChild(ButtonWidget.builder(Text.literal("Reset All Settings To Defaults"), b -> {
+		addDrawableChild(Button.builder(Component.literal("Reset All Settings To Defaults"), b -> {
 			config.resetToDefaults();
 			ConfigManager.save();
 			AdvChunkVisClient.onPerformanceSettingsChanged();
@@ -127,7 +127,7 @@ public class AdvChunkVisScreen extends Screen {
 	}
 
 	// ---------------------------------------------------------------
-	// Chunk Visualizer
+	// ChunkAccess Visualizer
 	// ---------------------------------------------------------------
 
 	private void buildVisualizer(int top) {
@@ -143,10 +143,10 @@ public class AdvChunkVisScreen extends Screen {
 				}));
 		y += 24;
 
-		addDrawableChild(CyclingButtonWidget.<RenderStyle>builder(style -> Text.literal(style.name().replace('_', ' ')))
+		addDrawableChild(CycleButton.<RenderStyle>builder(style -> Component.literal(style.name().replace('_', ' ')))
 				.values(RenderStyle.values())
 				.initially(config.borderStyle)
-				.build(x, y, w, 20, Text.literal("Border Style"), (btn, value) -> {
+				.build(x, y, w, 20, Component.literal("Border Style"), (btn, value) -> {
 					config.borderStyle = value;
 					ConfigManager.save();
 				}));
@@ -182,33 +182,33 @@ public class AdvChunkVisScreen extends Screen {
 				}));
 		y += 24;
 
-		addDrawableChild(toggleButton(x, y, "Color By Chunk State", config.colorByState, v -> {
+		addDrawableChild(toggleButton(x, y, "Color By ChunkAccess State", config.colorByState, v -> {
 			config.colorByState = v;
 			ConfigManager.save();
 		}));
 		y += 24;
 
-		addDrawableChild(toggleButton(x, y, "Selected Chunk Highlight", config.renderSelectedHighlight, v -> {
+		addDrawableChild(toggleButton(x, y, "Selected ChunkAccess Highlight", config.renderSelectedHighlight, v -> {
 			config.renderSelectedHighlight = v;
 			ConfigManager.save();
 		}));
 	}
 
 	// ---------------------------------------------------------------
-	// Chunk Inspector
+	// ChunkAccess Inspector
 	// ---------------------------------------------------------------
 
 	private void buildInspector(int top) {
 		int x = width / 2 - 150;
 		int y = top + 20;
 
-		addDrawableChild(ButtonWidget.builder(Text.literal("Select Chunk Under Crosshair"), b -> {
+		addDrawableChild(Button.builder(Component.literal("Select ChunkAccess Under Crosshair"), b -> {
 			if (client != null) {
 				AdvChunkVisClient.selectionManager().selectUnderCrosshair(client);
 			}
 		}).dimensions(x, y, 300, 20).build());
 		y += 24;
-		addDrawableChild(ButtonWidget.builder(Text.literal("Clear Selection"), b ->
+		addDrawableChild(Button.builder(Component.literal("Clear Selection"), b ->
 				AdvChunkVisClient.selectionManager().clear())
 				.dimensions(x, y, 300, 20).build());
 		// The actual inspection readout is drawn live in render(), below
@@ -310,7 +310,7 @@ public class AdvChunkVisScreen extends Screen {
 				}));
 		y += 30;
 		// The "Per-State Border Colors" heading above this row of fields
-		// is drawn live in render() (it needs the TextRenderer/DrawContext
+		// is drawn live in render() (it needs the Font/GuiGraphicsExtractor
 		// that aren't available here in init()); renderingColorsTop
 		// records where that row starts so render() can align the label.
 		renderingColorsTop = y;
@@ -343,7 +343,7 @@ public class AdvChunkVisScreen extends Screen {
 		int y = top + 20;
 		int w = 300;
 
-		addDrawableChild(ButtonWidget.builder(Text.literal("+ New Waypoint At Current Position"), b -> {
+		addDrawableChild(Button.builder(Component.literal("+ New Waypoint At Current Position"), b -> {
 			if (client == null || client.player == null || client.world == null) {
 				return;
 			}
@@ -357,7 +357,7 @@ public class AdvChunkVisScreen extends Screen {
 			switchTab(ModTab.WAYPOINTS);
 		}).dimensions(x, y, (w - 6) / 2, 20).build());
 
-		addDrawableChild(ButtonWidget.builder(Text.literal("Export Collection"), b -> {
+		addDrawableChild(Button.builder(Component.literal("Export Collection"), b -> {
 			try {
 				java.nio.file.Path exportPath = net.fabricmc.loader.api.FabricLoader.getInstance().getConfigDir()
 						.resolve("advchunkvis_export_" + System.currentTimeMillis() + ".json");
@@ -375,37 +375,37 @@ public class AdvChunkVisScreen extends Screen {
 		for (int i = 0; i < shown; i++) {
 			Waypoint wp = waypoints.get(i);
 			addDrawableChild(new WaypointRow(x, y, w, wp));
-			addDrawableChild(ButtonWidget.builder(Text.literal(wp.visible ? "V" : "H"), b -> {
+			addDrawableChild(Button.builder(Component.literal(wp.visible ? "V" : "H"), b -> {
 				wp.visible = !wp.visible;
 				AdvChunkVisClient.waypointManager().update(wp);
 				switchTab(ModTab.WAYPOINTS);
 			}).dimensions(x + w - 34, y, 16, 18).build());
-			addDrawableChild(ButtonWidget.builder(Text.literal("X"), b -> {
+			addDrawableChild(Button.builder(Component.literal("X"), b -> {
 				AdvChunkVisClient.waypointManager().remove(wp.id);
-				notifyPlayer(Text.translatable("advchunkvis.message.waypoint_removed", wp.name).getString());
+				notifyPlayer(Component.translatable("advchunkvis.message.waypoint_removed", wp.name).getString());
 				switchTab(ModTab.WAYPOINTS);
 			}).dimensions(x + w - 17, y, 17, 18).build());
 			y += 22;
 		}
 
 		if (waypoints.size() > shown) {
-			addDrawableChild(ButtonWidget.builder(
-					Text.literal("+" + (waypoints.size() - shown) + " more (resize window or delete some)"),
+			addDrawableChild(Button.builder(
+					Component.literal("+" + (waypoints.size() - shown) + " more (resize window or delete some)"),
 					b -> {}).dimensions(x, y, w, 16).build());
 		}
 	}
 
 	private void notifyPlayer(String message) {
 		if (client != null && client.player != null) {
-			client.player.sendMessage(Text.literal("[ChunkVis] " + message), true);
+			client.player.sendMessage(Component.literal("[ChunkVis] " + message), true);
 		}
 	}
 
-	private class WaypointRow extends ButtonWidget {
+	private class WaypointRow extends Button {
 		private final Waypoint waypoint;
 
 		WaypointRow(int x, int y, int width, Waypoint waypoint) {
-			super(x, y, width - 36, 18, Text.literal(rowLabel(waypoint)), b -> {}, DEFAULT_NARRATION_SUPPLIER);
+			super(x, y, width - 36, 18, Component.literal(rowLabel(waypoint)), b -> {}, DEFAULT_NARRATION_SUPPLIER);
 			this.waypoint = waypoint;
 		}
 
@@ -420,7 +420,7 @@ public class AdvChunkVisScreen extends Screen {
 			// by the adjacent "V"/"X" buttons built alongside this row.
 			if (client != null) {
 				client.keyboard.setClipboard(waypoint.coordinateString());
-				notifyPlayer(Text.translatable("advchunkvis.message.coords_copied").getString());
+				notifyPlayer(Component.translatable("advchunkvis.message.coords_copied").getString());
 			}
 		}
 	}
@@ -434,10 +434,10 @@ public class AdvChunkVisScreen extends Screen {
 		int y = top + 20;
 		int w = 300;
 
-		addDrawableChild(CyclingButtonWidget.<PerformanceProfile>builder(p -> Text.literal(profileLabel(p)))
+		addDrawableChild(CycleButton.<PerformanceProfile>builder(p -> Component.literal(profileLabel(p)))
 				.values(PerformanceProfile.values())
 				.initially(config.performanceProfile)
-				.build(x, y, w, 20, Text.literal("Performance Profile"), (btn, value) -> {
+				.build(x, y, w, 20, Component.literal("Performance Profile"), (btn, value) -> {
 					config.performanceProfile = value;
 					ConfigManager.save();
 					AdvChunkVisClient.onPerformanceSettingsChanged();
@@ -511,13 +511,13 @@ public class AdvChunkVisScreen extends Screen {
 					ConfigManager.save();
 				}));
 		y += 30;
-		addDrawableChild(ButtonWidget.builder(Text.literal("Open Controls (Keybindings)"), b -> {
+		addDrawableChild(Button.builder(Component.literal("Open Controls (Keybindings)"), b -> {
 			if (client != null) {
 				client.setScreen(new net.minecraft.client.gui.screen.option.ControlsOptionsScreen(this, client.options));
 			}
 		}).dimensions(x, y, w, 20).build());
 		y += 24;
-		addDrawableChild(ButtonWidget.builder(Text.literal("Reset All Settings To Defaults"), b -> {
+		addDrawableChild(Button.builder(Component.literal("Reset All Settings To Defaults"), b -> {
 			config.resetToDefaults();
 			ConfigManager.save();
 			AdvChunkVisClient.onPerformanceSettingsChanged();
@@ -529,16 +529,16 @@ public class AdvChunkVisScreen extends Screen {
 	// Shared helpers
 	// ---------------------------------------------------------------
 
-	private ButtonWidget toggleButton(int x, int y, String label, boolean initial, java.util.function.Consumer<Boolean> onChange) {
-		return CyclingButtonWidget.onOffBuilder(initial)
-				.build(x, y, 300, 20, Text.literal(label), (btn, value) -> onChange.accept(value));
+	private Button toggleButton(int x, int y, String label, boolean initial, java.util.function.Consumer<Boolean> onChange) {
+		return CycleButton.onOffBuilder(initial)
+				.build(x, y, 300, 20, Component.literal(label), (btn, value) -> onChange.accept(value));
 	}
 
-	private class TabButton extends ButtonWidget {
+	private class TabButton extends Button {
 		private final ModTab tab;
 
 		TabButton(int x, int y, int width, int height, ModTab tab) {
-			super(x, y, width, height, Text.translatable(tab.translationKey), b -> {}, DEFAULT_NARRATION_SUPPLIER);
+			super(x, y, width, height, Component.translatable(tab.translationKey), b -> {}, DEFAULT_NARRATION_SUPPLIER);
 			this.tab = tab;
 		}
 
@@ -548,7 +548,7 @@ public class AdvChunkVisScreen extends Screen {
 		}
 
 		@Override
-		public void renderWidget(DrawContext context, int mouseX, int mouseY, float delta) {
+		public void renderWidget(GuiGraphicsExtractor context, int mouseX, int mouseY, float delta) {
 			boolean active = tab == activeTab;
 			int bg = active ? Theme.PANEL_BG_ALT : Theme.BLACK_BG;
 			context.fill(getX(), getY(), getX() + getWidth(), getY() + getHeight(), bg);
@@ -560,7 +560,7 @@ public class AdvChunkVisScreen extends Screen {
 	}
 
 	@Override
-	public void render(DrawContext context, int mouseX, int mouseY, float delta) {
+	public void render(GuiGraphicsExtractor context, int mouseX, int mouseY, float delta) {
 		renderBackground(context, mouseX, mouseY, delta);
 		Theme.panel(context, CONTENT_MARGIN - 4, 2, width - 2 * (CONTENT_MARGIN - 4), height - 4);
 		Theme.accentBar(context, CONTENT_MARGIN - 4, TAB_BAR_HEIGHT + 8, width - 2 * (CONTENT_MARGIN - 4));
@@ -581,14 +581,14 @@ public class AdvChunkVisScreen extends Screen {
 	}
 
 	@Override
-	public void renderBackground(DrawContext context, int mouseX, int mouseY, float delta) {
+	public void renderBackground(GuiGraphicsExtractor context, int mouseX, int mouseY, float delta) {
 		context.fill(0, 0, width, height, 0xCC050008);
 	}
 
-	private void renderDashboardSummary(DrawContext context) {
+	private void renderDashboardSummary(GuiGraphicsExtractor context) {
 		int x = width / 2 - 150;
 		int y = TAB_BAR_HEIGHT + 14;
-		context.drawTextWithShadow(textRenderer, "Advanced Chunk Visualizer - Dashboard", x, y, Theme.TEXT_PRIMARY);
+		context.drawTextWithShadow(textRenderer, "Advanced ChunkAccess Visualizer - Dashboard", x, y, Theme.TEXT_PRIMARY);
 		context.drawTextWithShadow(textRenderer,
 				"Radius " + config.visualizationRadius + "  |  Style " + config.borderStyle.name()
 						+ "  |  Waypoints " + AdvChunkVisClient.waypointManager().count(),
@@ -599,7 +599,7 @@ public class AdvChunkVisScreen extends Screen {
 				x, y + 24, Theme.TEXT_SECONDARY);
 	}
 
-	private void renderInspectorReadout(DrawContext context) {
+	private void renderInspectorReadout(GuiGraphicsExtractor context) {
 		int x = width / 2 - 150;
 		int y = TAB_BAR_HEIGHT + 70;
 		int w = 300;
@@ -616,7 +616,7 @@ public class AdvChunkVisScreen extends Screen {
 					client.world == null ? 0 : client.world.getRegistryKey().getValue().toString().hashCode()));
 		}
 
-		context.drawTextWithShadow(textRenderer, "Selected Chunk: [" + selection.x + ", " + selection.z + "]", x, y, Theme.ACCENT_BRIGHT);
+		context.drawTextWithShadow(textRenderer, "Selected ChunkAccess: [" + selection.x + ", " + selection.z + "]", x, y, Theme.ACCENT_BRIGHT);
 		y += 12;
 
 		if (data == null) {
@@ -649,7 +649,7 @@ public class AdvChunkVisScreen extends Screen {
 		}
 	}
 
-	private void renderPerformanceReadout(DrawContext context) {
+	private void renderPerformanceReadout(GuiGraphicsExtractor context) {
 		int x = width / 2 - 150;
 		int y = TAB_BAR_HEIGHT + 160;
 		double frameMs = AdvChunkVisClient.performanceManager().averageFrameTimeMs();

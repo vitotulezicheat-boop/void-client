@@ -1,6 +1,6 @@
 package com.chunkvision.advchunkvis.gui;
 
-import net.minecraft.client.gui.DrawContext;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 
 /**
  * The "premium dark-purple and black" visual language used across
@@ -29,28 +29,28 @@ public final class Theme {
 	public static final int WARNING = 0xFFFEE440;
 	public static final int DANGER = 0xFFFF4D6D;
 
-	public static void panel(DrawContext ctx, int x, int y, int width, int height) {
+	public static void panel(GuiGraphicsExtractor ctx, int x, int y, int width, int height) {
 		ctx.fill(x, y, x + width, y + height, PANEL_BG);
 		border(ctx, x, y, width, height, BORDER_DIM);
 	}
 
-	public static void panelAlt(DrawContext ctx, int x, int y, int width, int height) {
+	public static void panelAlt(GuiGraphicsExtractor ctx, int x, int y, int width, int height) {
 		ctx.fill(x, y, x + width, y + height, PANEL_BG_ALT);
 		border(ctx, x, y, width, height, BORDER_DIM);
 	}
 
-	public static void border(DrawContext ctx, int x, int y, int width, int height, int color) {
+	public static void border(GuiGraphicsExtractor ctx, int x, int y, int width, int height, int color) {
 		ctx.fill(x, y, x + width, y + 1, color);
 		ctx.fill(x, y + height - 1, x + width, y + height, color);
 		ctx.fill(x, y, x + 1, y + height, color);
 		ctx.fill(x + width - 1, y, x + width, y + height, color);
 	}
 
-	public static void accentBar(DrawContext ctx, int x, int y, int width) {
+	public static void accentBar(GuiGraphicsExtractor ctx, int x, int y, int width) {
 		ctx.fillGradient(x, y, x + width, y + 2, ACCENT, ACCENT_BRIGHT);
 	}
 
-	public static void sectionLabel(DrawContext ctx, net.minecraft.client.font.TextRenderer tr, String text, int x, int y) {
+	public static void sectionLabel(GuiGraphicsExtractor ctx, net.minecraft.client.font.Font tr, String text, int x, int y) {
 		ctx.drawText(tr, text, x, y, ACCENT_BRIGHT, false);
 	}
 }

@@ -8,7 +8,7 @@ public enum ChunkState {
 	LOADED("Loaded", 0x9B5DE5),
 	UNLOADED("Unloaded", 0x4A4A55),
 	SELECTED("Selected", 0xF72585),
-	PLAYER_CURRENT("Current Chunk", 0x00F5D4),
+	PLAYER_CURRENT("Current ChunkAccess", 0x00F5D4),
 	EXPLORED("Previously Explored", 0x7209B7),
 	UNEXPLORED("Unexplored", 0x3A0CA3),
 	WAYPOINT("Contains Waypoint", 0xFEE440),

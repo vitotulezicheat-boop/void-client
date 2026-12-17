@@ -1,19 +1,19 @@
 package com.chunkvision.advchunkvis.gui.widget;
 
-import net.minecraft.client.gui.widget.SliderWidget;
-import net.minecraft.text.Text;
+import net.minecraft.client.gui.components.AbstractSliderButton;
+import net.minecraft.network.chat.Component;
 
 import java.util.function.Consumer;
 import java.util.function.Function;
 
 /**
- * A {@link SliderWidget} that formats its own label from a
+ * A {@link AbstractSliderButton} that formats its own label from a
  * caller-supplied formatter and reports the live (0..1-mapped) value
  * back out through a callback, used throughout the Visualizer /
  * Rendering / Waypoints / Performance tabs for every numeric
  * setting (opacity, thickness, radius, intervals, etc.).
  */
-public class LabeledSliderWidget extends SliderWidget {
+public class LabeledSliderWidget extends AbstractSliderButton {
 
 	private final double min;
 	private final double max;
@@ -22,7 +22,7 @@ public class LabeledSliderWidget extends SliderWidget {
 
 	public LabeledSliderWidget(int x, int y, int width, int height, double min, double max, double initial,
 								Function<Double, String> labelFormatter, Consumer<Double> onChange) {
-		super(x, y, width, height, Text.literal(labelFormatter.apply(initial)), normalize(initial, min, max));
+		super(x, y, width, height, Component.literal(labelFormatter.apply(initial)), normalize(initial, min, max));
 		this.min = min;
 		this.max = max;
 		this.labelFormatter = labelFormatter;
@@ -42,7 +42,7 @@ public class LabeledSliderWidget extends SliderWidget {
 
 	@Override
 	protected void updateMessage() {
-		setMessage(Text.literal(labelFormatter.apply(denormalize())));
+		setMessage(Component.literal(labelFormatter.apply(denormalize())));
 	}
 
 	@Override

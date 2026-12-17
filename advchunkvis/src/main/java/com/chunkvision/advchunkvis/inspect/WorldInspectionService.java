@@ -2,15 +2,15 @@ package com.chunkvision.advchunkvis.inspect;
 
 import com.chunkvision.advchunkvis.config.ModConfig;
 import com.chunkvision.advchunkvis.perf.ChunkDataCache;
-import net.minecraft.client.MinecraftClient;
-import net.minecraft.client.world.ClientWorld;
-import net.minecraft.registry.entry.RegistryEntry;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.ChunkPos;
-import net.minecraft.util.math.Heightmap;
-import net.minecraft.world.biome.Biome;
-import net.minecraft.world.chunk.Chunk;
-import net.minecraft.world.chunk.WorldChunk;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.multiplayer.ClientLevel;
+import net.minecraft.core.Holder;
+import net.minecraft.core.BlockPos;
+import net.minecraft.world.level.ChunkPos;
+import net.minecraft.world.level.levelgen.Heightmap;
+import net.minecraft.world.level.biome.Biome;
+import net.minecraft.world.level.chunk.ChunkAccess;
+import net.minecraft.world.level.chunk.LevelChunk;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -76,8 +76,8 @@ public class WorldInspectionService {
 	 * read is better than a blocking one - but also schedules a
 	 * refresh in the background when stale or missing).
 	 */
-	public ChunkInspectionData getOrSample(MinecraftClient client, int chunkX, int chunkZ, ModConfig config) {
-		ClientWorld world = client.world;
+	public ChunkInspectionData getOrSample(Minecraft client, int chunkX, int chunkZ, ModConfig config) {
+		ClientLevel world = client.world;
 		if (world == null) {
 			return null;
 		}
@@ -109,7 +109,7 @@ public class WorldInspectionService {
 		return cached;
 	}
 
-	private void scheduleSample(MinecraftClient client, ClientWorld world, int chunkX, int chunkZ,
+	private void scheduleSample(Minecraft client, ClientLevel world, int chunkX, int chunkZ,
 								 String dimensionId, long key, ModConfig config) {
 		synchronized (inFlight) {
 			if (inFlight.contains(key)) {
@@ -125,7 +125,7 @@ public class WorldInspectionService {
 					cache.put(key, data);
 				}
 			} catch (Exception e) {
-				LOGGER.debug("Chunk sampling failed for {},{}", chunkX, chunkZ, e);
+				LOGGER.debug("ChunkAccess sampling failed for {},{}", chunkX, chunkZ, e);
 			} finally {
 				synchronized (inFlight) {
 					inFlight.remove(key);
@@ -139,9 +139,9 @@ public class WorldInspectionService {
 	 * call off the render thread: it only reads already-resident chunk
 	 * data structures (no world mutation, no new network requests).
 	 */
-	private ChunkInspectionData sampleChunk(MinecraftClient client, ClientWorld world, int chunkX, int chunkZ,
+	private ChunkInspectionData sampleChunk(Minecraft client, ClientLevel world, int chunkX, int chunkZ,
 											 String dimensionId, ModConfig config) {
-		WorldChunk chunk = world.getChunk(chunkX, chunkZ);
+		LevelChunk chunk = world.getChunk(chunkX, chunkZ);
 		if (chunk == null) {
 			return null;
 		}
@@ -182,7 +182,7 @@ public class WorldInspectionService {
 				heightSamples++;
 
 				if (config.showBiomeInfo) {
-					RegistryEntry<Biome> biomeEntry = world.getBiome(new BlockPos(worldX, surfaceY, worldZ));
+					Holder<Biome> biomeEntry = world.getBiome(new BlockPos(worldX, surfaceY, worldZ));
 					String biomeId = biomeEntry.getKey()
 							.map(k -> k.getValue().toString())
 							.orElse("unknown");
@@ -244,7 +244,7 @@ public class WorldInspectionService {
 	}
 
 	/** True if the given chunk position is currently loaded client-side. */
-	public static boolean isLoaded(ClientWorld world, int chunkX, int chunkZ) {
+	public static boolean isLoaded(ClientLevel world, int chunkX, int chunkZ) {
 		return world.getChunkManager().isChunkLoaded(chunkX, chunkZ);
 	}
 

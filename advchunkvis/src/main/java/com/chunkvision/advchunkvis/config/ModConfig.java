@@ -10,7 +10,7 @@ import java.util.Map;
  */
 public class ModConfig {
 
-	// ----- Chunk Visualization -----
+	// ----- ChunkAccess Visualization -----
 	public boolean overlayEnabled = true;
 	public boolean renderLabels = true;
 	public boolean renderSelectedHighlight = true;

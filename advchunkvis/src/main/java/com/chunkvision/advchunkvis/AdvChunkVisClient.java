@@ -39,7 +39,7 @@ public class AdvChunkVisClient implements ClientModInitializer {
 
 	@Override
 	public void onInitializeClient() {
-		LOGGER.info("Initializing Advanced Chunk Visualizer");
+		LOGGER.info("Initializing Advanced ChunkAccess Visualizer");
 
 		config = ConfigManager.get();
 		chunkCache = new ChunkDataCache(config.effectiveCacheSize());
@@ -97,7 +97,7 @@ public class AdvChunkVisClient implements ClientModInitializer {
 			}
 		}, "advchunkvis-shutdown"));
 
-		LOGGER.info("Advanced Chunk Visualizer initialized");
+		LOGGER.info("Advanced ChunkAccess Visualizer initialized");
 	}
 
 	public static ModConfig config() {

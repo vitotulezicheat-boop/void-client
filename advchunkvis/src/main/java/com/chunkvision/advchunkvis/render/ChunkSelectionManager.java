@@ -1,10 +1,10 @@
 package com.chunkvision.advchunkvis.render;
 
-import net.minecraft.client.MinecraftClient;
-import net.minecraft.util.hit.BlockHitResult;
-import net.minecraft.util.hit.HitResult;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.ChunkPos;
+import net.minecraft.client.Minecraft;
+import net.minecraft.world.phys.BlockHitResult;
+import net.minecraft.world.phys.HitResult;
+import net.minecraft.core.BlockPos;
+import net.minecraft.world.level.ChunkPos;
 
 import java.util.LinkedHashSet;
 import java.util.Set;
@@ -13,7 +13,7 @@ import java.util.Set;
  * Tracks which chunk(s) are currently "selected" for highlighting
  * and detailed inspection. A chunk becomes selected either by
  * pressing the select keybinding while looking at it, or by clicking
- * it in the Chunk Inspector / World Information GUI tabs. Multiple
+ * it in the ChunkAccess Inspector / World Information GUI tabs. Multiple
  * chunks can be selected at once so the inspector can show a
  * side-by-side comparison.
  */
@@ -65,7 +65,7 @@ public class ChunkSelectionManager {
 	}
 
 	/** Selects the chunk the player is currently looking at (raycast against the targeted block, falling back to feet position). */
-	public void selectUnderCrosshair(MinecraftClient client) {
+	public void selectUnderCrosshair(Minecraft client) {
 		if (client.player == null) {
 			return;
 		}
