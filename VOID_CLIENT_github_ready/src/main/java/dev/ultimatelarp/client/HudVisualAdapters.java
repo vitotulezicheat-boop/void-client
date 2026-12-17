@@ -41,9 +41,9 @@ public final class HudVisualAdapters {
         addIfEnabled(rows, runtime, "bunny_coordinates", () -> String.format(
                 "XYZ  %.1f  %.1f  %.1f", client.player.getX(), client.player.getY(), client.player.getZ()));
         addIfEnabled(rows, runtime, "bunny_biome", () -> "BIOME  " + client.level.getBiome(client.player.blockPosition())
-                .unwrapKey().map(key -> key.location().getPath().replace('_', ' ')).orElse("unknown"));
+                .unwrapKey().map(key -> key.identifier().getPath().replace('_', ' ')).orElse("unknown"));
         addIfEnabled(rows, runtime, "bunny_clock", () -> "LOCAL  " + LocalTime.now().format(CLOCK));
-        addIfEnabled(rows, runtime, "bunny_world_clock", () -> "WORLD  " + worldTime(client.level.getDayTime()));
+        addIfEnabled(rows, runtime, "bunny_world_clock", () -> "WORLD  " + worldTime(client.level.getDefaultClockTime()));
         addIfEnabled(rows, runtime, "bunny_memory", () -> "MEMORY  " + memoryUsage());
         addIfEnabled(rows, runtime, "bunny_fps_counter", () -> "FPS  " + client.getFps());
         addIfEnabled(rows, runtime, "nova_performance", () -> "FPS  " + client.getFps());

@@ -1,9 +1,11 @@
 package dev.ultimatelarp.client;
 
+import com.mojang.blaze3d.platform.InputConstants;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.network.chat.Component;
 
 import java.util.ArrayList;
@@ -116,9 +118,12 @@ public final class ModuleScreen extends Screen {
     }
 
     @Override
-    public boolean mouseClicked(double mouseX, double mouseY, int button) {
-        if (super.mouseClicked(mouseX, mouseY, button)) return true;
-        if (button != 0 && button != 1) return false;
+    public boolean mouseClicked(MouseButtonEvent event, boolean doubleClick) {
+        if (super.mouseClicked(event, doubleClick)) return true;
+        double mouseX = event.x();
+        double mouseY = event.y();
+        int button = event.button();
+        if (button != InputConstants.MOUSE_BUTTON_LEFT && button != InputConstants.MOUSE_BUTTON_RIGHT) return false;
         int panelWidth = Math.min(620, width - 24);
         int panelHeight = Math.min(470, height - 24);
         int left = (width - panelWidth) / 2;
@@ -142,7 +147,7 @@ public final class ModuleScreen extends Screen {
             int index = scroll + row;
             if (index < visible.size()) {
                 ModuleDefinition selected = visible.get(index);
-                if (button == 1) {
+                if (button == InputConstants.MOUSE_BUTTON_RIGHT) {
                     minecraft.gui.setScreen(new ModuleSettingsScreen(runtime, selected, this));
                 } else if (runtime.isImplemented(selected)) {
                     runtime.toggle(selected);

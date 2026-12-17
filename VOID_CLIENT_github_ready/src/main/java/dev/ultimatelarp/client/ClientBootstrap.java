@@ -57,7 +57,7 @@ public final class ClientBootstrap {
                 Identifier.fromNamespaceAndPath("ultimate_larp", "main"));
         KeyMapping openMenu = KeyMappingHelper.registerKeyMapping(new KeyMapping(
                 "key.ultimate_larp.open_menu", InputConstants.Type.KEYBOARD,
-                InputConstants.KEY_RIGHT_SHIFT, category));
+                InputConstants.getKey("key.keyboard.right.shift").getValue(), category));
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             while (openMenu.consumeClick()) {
                 ModuleRuntime active = runtime;
