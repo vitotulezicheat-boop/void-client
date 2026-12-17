@@ -26,7 +26,7 @@ jobs:
         run: |
           J=$(find ~/.gradle VOID_CLIENT_github_ready -name '*client-gametest*.jar' | grep -v source | head -1)
           MC=$(find VOID_CLIENT_github_ready/.gradle -name 'minecraft-merged*.jar' | head -1)
-          for c in context.TestSingleplayerContext TestSingleplayerContext context.TestServerContext world.TestWorldSave; do
+          for c in context.TestServerConnection context.TestClientLevelContext context.TestClientConnection world.TestClientLevelContext; do
             javap -cp "$J:$MC" net.fabricmc.fabric.api.client.gametest.v1.$c || true; done
           unzip -Z1 "$J" | grep -E 'v1/.*(Level|World).*class'
           javap -cp "$J:$MC" $(unzip -Z1 "$J" | grep -E 'v1/.*(ClientLevelContext|ClientWorldContext).*class' | sed 's/.class$//; s#/#.#g') || true
