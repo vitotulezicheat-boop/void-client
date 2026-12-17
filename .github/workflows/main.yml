@@ -17,7 +17,7 @@ jobs:
       - name: Find the project
         id: project
         run: |
-          find_project() { find . -name build.gradle -not -path '*/.*' -printf '%h\n' | head -n 1; }
+          find_project() { find . -name build.gradle -not -path '*/.*' -not -path './advchunkvis/*' -printf '%h\n' | head -n 1; }
           dir=$(find_project)
           if [ -z "$dir" ]; then
             for z in $(find . -name '*.zip' -not -path './.git/*'); do unzip -q -o "$z" -d unpacked; done

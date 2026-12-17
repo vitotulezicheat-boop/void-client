@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "advchunkvis",
+	"version": "${version}",
+	"name": "Advanced Chunk Visualizer",
+	"description": "Advanced chunk-border visualization, world inspection, terrain analysis and a custom waypoint system for Minecraft Java Edition 26.3.",
+	"authors": [
+		"ChunkVision"
+	],
+	"contact": {
+		"homepage": "https://example.com/advchunkvis",
+		"sources": "https://example.com/advchunkvis"
+	},
+	"license": "MIT",
+	"icon": "assets/advchunkvis/icon/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.chunkvision.advchunkvis.AdvChunkVisClient"
+		]
+	},
+	"mixins": [],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"custom": {
+		"modmenu": {
+			"badges": [
+				"client"
+			]
+		}
+	}
+}

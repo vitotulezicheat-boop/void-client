@@ -1,0 +1,39 @@
+{
+	"key.advchunkvis.category": "Advanced Chunk Visualizer",
+	"key.advchunkvis.toggle_overlay": "Toggle Chunk Overlay",
+	"key.advchunkvis.open_gui": "Open Chunk Visualizer GUI",
+	"key.advchunkvis.add_waypoint": "Add Waypoint At Position",
+	"key.advchunkvis.cycle_style": "Cycle Border Style",
+	"key.advchunkvis.select_chunk": "Select Chunk Under Crosshair",
+	"key.advchunkvis.toggle_labels": "Toggle Chunk Labels",
+
+	"advchunkvis.gui.title": "Advanced Chunk Visualizer",
+	"advchunkvis.gui.tab.dashboard": "Dashboard",
+	"advchunkvis.gui.tab.visualizer": "Chunk Visualizer",
+	"advchunkvis.gui.tab.inspector": "Chunk Inspector",
+	"advchunkvis.gui.tab.worldinfo": "World Information",
+	"advchunkvis.gui.tab.rendering": "Rendering",
+	"advchunkvis.gui.tab.waypoints": "Waypoints",
+	"advchunkvis.gui.tab.performance": "Performance",
+	"advchunkvis.gui.tab.advanced": "Advanced Settings",
+
+	"advchunkvis.gui.waypoint.new": "New Waypoint",
+	"advchunkvis.gui.waypoint.save": "Save",
+	"advchunkvis.gui.waypoint.cancel": "Cancel",
+	"advchunkvis.gui.waypoint.delete": "Delete",
+	"advchunkvis.gui.waypoint.copy": "Copy Coordinates",
+
+	"advchunkvis.message.waypoint_added": "Waypoint added: %s",
+	"advchunkvis.message.waypoint_removed": "Waypoint removed: %s",
+	"advchunkvis.message.coords_copied": "Coordinates copied to clipboard",
+	"advchunkvis.message.chunk_selected": "Selected chunk [%s, %s]",
+	"advchunkvis.message.config_reset": "Configuration reset to defaults",
+
+	"advchunkvis.config.radius": "Visualization Radius",
+	"advchunkvis.config.opacity": "Opacity",
+	"advchunkvis.config.thickness": "Line Thickness",
+	"advchunkvis.config.style": "Border Style",
+	"advchunkvis.config.glow": "Neon Glow",
+
+	"itemGroup.advchunkvis": "Advanced Chunk Visualizer"
+}
