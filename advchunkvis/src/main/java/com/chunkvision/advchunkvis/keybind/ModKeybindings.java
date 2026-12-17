@@ -42,11 +42,11 @@ public final class ModKeybindings {
 		addWaypoint = KeyMappingHelper.registerKeyMapping(new KeyMapping(
 				"key.advchunkvis.add_waypoint", InputConstants.Type.KEYBOARD, InputConstants.KEY_B, CATEGORY));
 		cycleStyle = KeyMappingHelper.registerKeyMapping(new KeyMapping(
-				"key.advchunkvis.cycle_style", InputConstants.Type.KEYBOARD, -1, CATEGORY));
+				"key.advchunkvis.cycle_style", InputConstants.Type.KEYBOARD, InputConstants.KEY_SEMICOLON, CATEGORY));
 		selectChunk = KeyMappingHelper.registerKeyMapping(new KeyMapping(
-				"key.advchunkvis.select_chunk", InputConstants.Type.KEYBOARD, -1, CATEGORY));
+				"key.advchunkvis.select_chunk", InputConstants.Type.KEYBOARD, InputConstants.KEY_COMMA, CATEGORY));
 		toggleLabels = KeyMappingHelper.registerKeyMapping(new KeyMapping(
-				"key.advchunkvis.toggle_labels", InputConstants.Type.KEYBOARD, -1, CATEGORY));
+				"key.advchunkvis.toggle_labels", InputConstants.Type.KEYBOARD, InputConstants.KEY_PERIOD, CATEGORY));
 	}
 
 	/** Called once per client tick from the main mod entrypoint. */
