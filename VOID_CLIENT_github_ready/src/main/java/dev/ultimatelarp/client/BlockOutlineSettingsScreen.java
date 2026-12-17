@@ -96,8 +96,7 @@ public final class BlockOutlineSettingsScreen extends Screen {
         message = "Default colors loaded; press Save colors.";
     }
 
-    @Override public void extractRenderState(GuiGraphicsExtractor g, int mouseX, int mouseY, float delta) {
-        extractBackground(g, mouseX, mouseY, delta);
+    @Override public void extractBackground(GuiGraphicsExtractor g, int mouseX, int mouseY, float delta) {
         int left = (width - 430) / 2, top = Math.max(18, (height - 300) / 2);
         g.fill(left, top, left + 430, top + 294, 0xEE100B1B);
         g.fill(left, top, left + 430, top + 3, 0xFFB45CFF);
@@ -108,7 +107,6 @@ public final class BlockOutlineSettingsScreen extends Screen {
         g.text(font, "Arc HEX", left + 18, top + 147, 0xFFCBB7DF, false);
         drawPreview(g, left + 355, top + 106);
         g.text(font, message, left + 18, top + 282, 0xFFD18BFF, false);
-        super.extractRenderState(g, mouseX, mouseY, delta);
     }
 
     private void drawPreview(GuiGraphicsExtractor g, int cx, int cy) {
@@ -139,5 +137,10 @@ public final class BlockOutlineSettingsScreen extends Screen {
     private int color(String raw, int fallback) {
         try { return 0xFF000000 | Integer.parseInt(raw.trim().replace("#", ""), 16); }
         catch (RuntimeException ignored) { return fallback; }
+    }
+
+    @Override
+    public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
+        super.extractRenderState(graphics, mouseX, mouseY, delta);
     }
 }

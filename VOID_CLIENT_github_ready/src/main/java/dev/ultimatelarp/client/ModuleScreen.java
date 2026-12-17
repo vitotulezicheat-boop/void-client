@@ -66,9 +66,7 @@ public final class ModuleScreen extends Screen {
 
     private int rowsAvailable() { return Math.max(1, (Math.min(470, height - 24) - 154) / 27); }
 
-    @Override
-    public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
-        extractBackground(graphics, mouseX, mouseY, delta);
+    @Override public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
         int panelWidth = Math.min(620, width - 24);
         int panelHeight = Math.min(470, height - 24);
         int left = (width - panelWidth) / 2;
@@ -114,7 +112,6 @@ public final class ModuleScreen extends Screen {
         }
         graphics.text(font, "Left-click: toggle  ·  Right-click: settings  ·  CATALOGUED entries are read-only  ·  Scroll",
                 left + 18, top + panelHeight - 22, MUTED, false);
-        super.extractRenderState(graphics, mouseX, mouseY, delta);
     }
 
     @Override
@@ -173,4 +170,9 @@ public final class ModuleScreen extends Screen {
 
     @Override
     public void onClose() { minecraft.gui.setScreen(parent); }
+
+    @Override
+    public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
+        super.extractRenderState(graphics, mouseX, mouseY, delta);
+    }
 }

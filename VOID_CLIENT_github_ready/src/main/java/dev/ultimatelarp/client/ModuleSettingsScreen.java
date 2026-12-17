@@ -56,8 +56,7 @@ public final class ModuleSettingsScreen extends Screen {
         rebuildWidgets();
     }
 
-    @Override public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
-        extractBackground(graphics, mouseX, mouseY, delta);
+    @Override public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
         int panelWidth = Math.min(500, width - 24), panelHeight = Math.min(430, height - 24);
         int left = (width - panelWidth) / 2, top = (height - panelHeight) / 2;
         graphics.fill(left, top, left + panelWidth, top + panelHeight, PANEL);
@@ -65,8 +64,12 @@ public final class ModuleSettingsScreen extends Screen {
         graphics.text(font, module.name() + " SETTINGS", left + 18, top + 18, 0xFFFFFFFF, false);
         graphics.text(font, runtime.edition().name() + "  ·  " + specs.size() + " CONFIGURABLE CONTROLS", left + 18, top + 38, MUTED, false);
         graphics.text(font, "Select a row to cycle its value. Settings save automatically.", left + 18, top + panelHeight - 22, MUTED, false);
-        super.extractRenderState(graphics, mouseX, mouseY, delta);
     }
 
     @Override public void onClose() { minecraft.gui.setScreen(parent); }
+
+    @Override
+    public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
+        super.extractRenderState(graphics, mouseX, mouseY, delta);
+    }
 }

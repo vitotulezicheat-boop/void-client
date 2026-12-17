@@ -80,8 +80,7 @@ public final class CrosshairSettingsScreen extends Screen {
         thickness.setValue("1"); style.setValue("cross"); message = "Defaults loaded; press Save to persist.";
     }
 
-    @Override public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
-        extractBackground(graphics, mouseX, mouseY, delta);
+    @Override public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
         int left = (width - 360) / 2; int top = Math.max(24, (height - 270) / 2);
         graphics.fill(left, top, left + 360, top + 282, 0xEE100B1B);
         graphics.fill(left, top, left + 360, top + 3, 0xFFB45CFF);
@@ -92,6 +91,10 @@ public final class CrosshairSettingsScreen extends Screen {
         graphics.text(font, "Thickness", left + 24, top + 156, 0xFFCBB7DF, false);
         graphics.text(font, "Style", left + 24, top + 188, 0xFFCBB7DF, false);
         graphics.text(font, message, left + 24, top + 204, 0xFFD18BFF, false);
+    }
+
+    @Override
+    public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
         super.extractRenderState(graphics, mouseX, mouseY, delta);
     }
 }
