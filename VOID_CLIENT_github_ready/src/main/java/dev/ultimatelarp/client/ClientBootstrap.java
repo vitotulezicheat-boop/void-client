@@ -38,7 +38,8 @@ public final class ClientBootstrap {
             dev.ultimatelarp.client.atmosphere.AtmosphereRuntimeAdapter.register(runtime);
 
             if (!hooksRegistered) {
-                registerMenuKey();
+                var category = registerMenuKey();
+                dev.ultimatelarp.client.fx.VoidFx.register(configDirectory, category);
                 hooksRegistered = true;
             }
 
@@ -52,7 +53,7 @@ public final class ClientBootstrap {
         }
     }
 
-    private static void registerMenuKey() {
+    private static KeyMapping.Category registerMenuKey() {
         KeyMapping.Category category = KeyMapping.Category.register(
                 Identifier.fromNamespaceAndPath("ultimate_larp", "main"));
         KeyMapping openMenu = KeyMappingHelper.registerKeyMapping(new KeyMapping(
@@ -61,9 +62,10 @@ public final class ClientBootstrap {
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             while (openMenu.consumeClick()) {
                 ModuleRuntime active = runtime;
-                if (active != null) client.gui.setScreen(new ModuleScreen(active, client.gui.screen()));
+                if (active != null) client.gui.setScreen(new dev.ultimatelarp.client.gui.VoidMenuScreen(active, client.gui.screen()));
             }
         });
+        return category;
     }
 
     public static ModuleRuntime runtime() { return runtime; }

@@ -47,6 +47,7 @@ def writeMetadata = { File target, String modId, String displayName, String entr
         description: 'VOID CLIENT for Minecraft Java 26.3. See README for implementation status.',
         environment: 'client',
         entrypoints: [client: [entrypoint]],
+        mixins: ['void_client.mixins.json'],
         depends: [
             fabricloader: ">=${project.loader_version}",
             minecraft: "~${project.minecraft_version}",
