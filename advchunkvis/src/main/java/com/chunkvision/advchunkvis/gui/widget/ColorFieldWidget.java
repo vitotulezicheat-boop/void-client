@@ -28,8 +28,8 @@ public class ColorFieldWidget extends EditBox {
 		this.currentRgb = initialRgb;
 		this.onValidColor = onValidColor;
 		setMaxLength(9);
-		setText(ColorUtil.toHexRgb(initialRgb));
-		setChangedListener(this::handleTextChanged);
+		setValue(ColorUtil.toHexRgb(initialRgb));
+		setResponder(this::handleTextChanged);
 	}
 
 	private void handleTextChanged(String text) {
@@ -49,7 +49,7 @@ public class ColorFieldWidget extends EditBox {
 
 	public void setColor(int rgb) {
 		this.currentRgb = rgb & 0xFFFFFF;
-		setText(ColorUtil.toHexRgb(this.currentRgb));
+		setValue(ColorUtil.toHexRgb(this.currentRgb));
 		lastInputValid = true;
 	}
 
@@ -60,8 +60,8 @@ public class ColorFieldWidget extends EditBox {
 	 * need to invoke it directly - just add the widget as normal.
 	 */
 	@Override
-	public void renderWidget(GuiGraphicsExtractor context, int mouseX, int mouseY, float delta) {
-		super.renderWidget(context, mouseX, mouseY, delta);
+	public void extractWidgetRenderState(GuiGraphicsExtractor context, int mouseX, int mouseY, float delta) {
+		super.extractWidgetRenderState(context, mouseX, mouseY, delta);
 		int swatchX = getX() + getWidth() + 4;
 		int swatchY = getY();
 		int size = getHeight();

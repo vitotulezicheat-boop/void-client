@@ -13,7 +13,7 @@ import java.util.Set;
  * Tracks which chunk(s) are currently "selected" for highlighting
  * and detailed inspection. A chunk becomes selected either by
  * pressing the select keybinding while looking at it, or by clicking
- * it in the ChunkAccess Inspector / World Information GUI tabs. Multiple
+ * it in the Chunk Inspector / World Information GUI tabs. Multiple
  * chunks can be selected at once so the inspector can show a
  * side-by-side comparison.
  */

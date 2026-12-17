@@ -50,7 +50,7 @@ public final class Theme {
 		ctx.fillGradient(x, y, x + width, y + 2, ACCENT, ACCENT_BRIGHT);
 	}
 
-	public static void sectionLabel(GuiGraphicsExtractor ctx, net.minecraft.client.font.Font tr, String text, int x, int y) {
-		ctx.drawText(tr, text, x, y, ACCENT_BRIGHT, false);
+	public static void sectionLabel(GuiGraphicsExtractor ctx, net.minecraft.client.gui.Font tr, String text, int x, int y) {
+		ctx.text(tr, text, x, y, ACCENT_BRIGHT, false);
 	}
 }

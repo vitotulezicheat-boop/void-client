@@ -11,7 +11,7 @@ import com.chunkvision.advchunkvis.render.ChunkSelectionManager;
 import com.chunkvision.advchunkvis.waypoint.WaypointManager;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
-import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents;
+import net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -39,7 +39,7 @@ public class AdvChunkVisClient implements ClientModInitializer {
 
 	@Override
 	public void onInitializeClient() {
-		LOGGER.info("Initializing Advanced ChunkAccess Visualizer");
+		LOGGER.info("Initializing Advanced Chunk Visualizer");
 
 		config = ConfigManager.get();
 		chunkCache = new ChunkDataCache(config.effectiveCacheSize());
@@ -51,10 +51,10 @@ public class AdvChunkVisClient implements ClientModInitializer {
 
 		ModKeybindings.register();
 
-		WorldRenderEvents.AFTER_TRANSLUCENT.register(context -> {
+		LevelRenderEvents.BEFORE_GIZMOS.register(context -> {
 			long start = System.nanoTime();
 			try {
-				renderer.render(context);
+				renderer.render();
 			} catch (Exception e) {
 				// A rendering exception must never crash the client; log
 				// once per occurrence at debug level and skip this frame.
@@ -97,7 +97,7 @@ public class AdvChunkVisClient implements ClientModInitializer {
 			}
 		}, "advchunkvis-shutdown"));
 
-		LOGGER.info("Advanced ChunkAccess Visualizer initialized");
+		LOGGER.info("Advanced Chunk Visualizer initialized");
 	}
 
 	public static ModConfig config() {

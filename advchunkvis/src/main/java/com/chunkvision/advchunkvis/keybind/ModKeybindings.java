@@ -16,7 +16,7 @@ import java.util.List;
 /**
  * Registers and polls every keybinding this mod exposes. All of
  * these are rebindable in the vanilla Controls screen under the
- * "Advanced ChunkAccess Visualizer" category, in addition to being
+ * "Advanced Chunk Visualizer" category, in addition to being
  * reachable from the mod's own Advanced Settings tab.
  */
 public final class ModKeybindings {
