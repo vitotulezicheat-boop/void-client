@@ -21,6 +21,15 @@ jobs:
           gradle -q generateVisualsMetadata
           cp build/generated/metadata/visuals/fabric.mod.json src/main/resources/fabric.mod.json
           xvfb-run -a -s "-screen 0 1280x720x24" gradle runClientGameTest -PvoidGametest --stacktrace
+      - name: API on failure
+        if: failure()
+        run: |
+          J=$(find ~/.gradle VOID_CLIENT_github_ready -name '*client-gametest*.jar' | grep -v source | head -1)
+          MC=$(find VOID_CLIENT_github_ready/.gradle -name 'minecraft-merged*.jar' | head -1)
+          for c in context.TestSingleplayerContext TestSingleplayerContext context.TestServerContext world.TestWorldSave; do
+            javap -cp "$J:$MC" net.fabricmc.fabric.api.client.gametest.v1.$c || true; done
+          unzip -Z1 "$J" | grep -E 'v1/.*(Level|World).*class'
+          javap -cp "$J:$MC" $(unzip -Z1 "$J" | grep -E 'v1/.*(ClientLevelContext|ClientWorldContext).*class' | sed 's/.class$//; s#/#.#g') || true
       - name: Print screenshots
         if: always()
         working-directory: VOID_CLIENT_github_ready
