@@ -499,12 +499,6 @@ public class AdvChunkVisScreen extends Screen {
 					ConfigManager.save();
 				}));
 		y += 30;
-		addRenderableWidget(Button.builder(Component.literal("Open Controls (Keybindings)"), b -> {
-			if (minecraft != null) {
-				minecraft.gui.setScreen(new net.minecraft.client.gui.screens.options.controls.KeyBindsScreen(this, minecraft.options));
-			}
-		}).bounds(x, y, w, 20).build());
-		y += 24;
 		addRenderableWidget(Button.builder(Component.literal("Reset All Settings To Defaults"), b -> {
 			config.resetToDefaults();
 			ConfigManager.save();

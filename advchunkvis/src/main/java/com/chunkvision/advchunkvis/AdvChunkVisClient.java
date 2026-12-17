@@ -3,13 +3,17 @@ package com.chunkvision.advchunkvis;
 import com.chunkvision.advchunkvis.config.ConfigManager;
 import com.chunkvision.advchunkvis.config.ModConfig;
 import com.chunkvision.advchunkvis.inspect.WorldInspectionService;
-import com.chunkvision.advchunkvis.keybind.ModKeybindings;
 import com.chunkvision.advchunkvis.perf.ChunkDataCache;
 import com.chunkvision.advchunkvis.perf.PerformanceManager;
 import com.chunkvision.advchunkvis.render.ChunkBorderRenderer;
 import com.chunkvision.advchunkvis.render.ChunkSelectionManager;
 import com.chunkvision.advchunkvis.waypoint.WaypointManager;
 import net.fabricmc.api.ClientModInitializer;
+import net.fabricmc.fabric.api.client.screen.v1.ScreenEvents;
+import net.fabricmc.fabric.api.client.screen.v1.Screens;
+import net.minecraft.client.gui.components.Button;
+import net.minecraft.client.gui.screens.PauseScreen;
+import net.minecraft.network.chat.Component;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
@@ -49,8 +53,6 @@ public class AdvChunkVisClient implements ClientModInitializer {
 		performanceManager = new PerformanceManager();
 		renderer = new ChunkBorderRenderer();
 
-		ModKeybindings.register();
-
 		LevelRenderEvents.BEFORE_GIZMOS.register(context -> {
 			long start = System.nanoTime();
 			try {
@@ -64,13 +66,17 @@ public class AdvChunkVisClient implements ClientModInitializer {
 			}
 		});
 
+		// The mod has no keybinds: its menu opens from a button on the pause screen.
+		ScreenEvents.AFTER_INIT.register((client, screen, scaledWidth, scaledHeight) -> {
+			if (screen instanceof PauseScreen) {
+				Screens.getWidgets(screen).add(Button.builder(Component.literal("Chunk Visualizer"),
+						b -> client.gui.setScreen(new com.chunkvision.advchunkvis.gui.AdvChunkVisScreen(screen)))
+						.bounds(scaledWidth - 130, 8, 122, 20).build());
+			}
+		});
+
 		ClientTickEvents.END_CLIENT_TICK.register(client -> {
 			performanceManager.onClientTick();
-			try {
-				ModKeybindings.pollAllAndHandle(client);
-			} catch (Exception e) {
-				LOGGER.debug("advchunkvis keybinding handling failed", e);
-			}
 		});
 
 		ClientPlayConnectionEvents.JOIN.register((handler, sender, client) -> {
