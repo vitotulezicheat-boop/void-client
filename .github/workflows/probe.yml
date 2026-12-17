@@ -1,29 +1,38 @@
-name: API probe
+name: In-game test
 on:
   push:
     branches: [claude/visuals-render]
-    paths: ['.github/probe.txt']
 permissions:
   contents: read
 jobs:
-  probe:
+  game:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-java@v5
         with: {distribution: temurin, java-version: '25'}
       - uses: gradle/actions/setup-gradle@v5
         with: {gradle-version: '9.6.0'}
-      - run: gradle dependencies --configuration compileClasspath -q && gradle compileJava -q
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libgl1-mesa-dri mesa-vulkan-drivers imagemagick >/dev/null
+      - name: Run the game
         working-directory: VOID_CLIENT_github_ready
-      - run: |
-          find ~/.gradle VOID_CLIENT_github_ready -name '*.jar' | grep -iE 'minecraft|fabric-rendering|fabric-key|fabric-rend' > jars.txt
-          cat jars.txt
-          CP=$(tr '\n' ':' < jars.txt)
-          for j in $(cat jars.txt); do unzip -Z1 "$j" '*.class' 2>/dev/null; done | sort -u > classes.txt
-          while read -r pat; do
-            case "$pat" in
-              ls:*) echo "=== $pat"; grep -E "${pat#ls:}" classes.txt | grep -v '\$' | head -150 || true ;;
-              *) echo "=== $pat"; javap -p -cp "$CP" "$pat" | grep -v lambda || true ;;
-            esac
-          done < .github/probe.txt
+        run: |
+          gradle -q generateVisualsMetadata
+          cp build/generated/metadata/visuals/fabric.mod.json src/main/resources/fabric.mod.json
+          xvfb-run -a -s "-screen 0 1280x720x24" gradle runClientGameTest -PvoidGametest --stacktrace
+      - name: Print screenshots
+        if: always()
+        working-directory: VOID_CLIENT_github_ready
+        run: |
+          files=$(find . -path '*screenshots*' -name '*.png' | sort)
+          echo "$files"
+          if [ -n "$files" ]; then
+            montage -label '%t' $files -tile 2x -geometry 640x360+4+4 -quality 72 shots.jpg
+            echo SHOTS-BEGIN; base64 -w 200 shots.jpg; echo SHOTS-END
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: VOID_CLIENT_github_ready/**/screenshots/*.png

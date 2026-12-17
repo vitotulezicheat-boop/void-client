@@ -109,3 +109,16 @@ tasks.named('jar') {
 tasks.named('assemble') {
     dependsOn tasks.named('fullJar'), tasks.named('visualsJar')
 }
+
+// In-game screenshot test: gradle runClientGameTest -PvoidGametest
+if (project.hasProperty('voidGametest')) {
+    fabricApi {
+        configureTests {
+            createSourceSet = true
+            modId = 'void-client-gametest'
+            enableGameTests = false
+            enableClientGameTests = true
+            eula = true
+        }
+    }
+}
