@@ -1,0 +1,49 @@
+name: Dump Minecraft 26.3 API
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/api-dump.yml'
+permissions:
+  contents: read
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '25'
+      - uses: gradle/actions/setup-gradle@v5
+        with:
+          gradle-version: '9.6.0'
+      - name: Resolve Minecraft through Loom
+        run: gradle build --stacktrace
+        working-directory: advchunkvis
+      - name: Try to generate decompiled sources
+        continue-on-error: true
+        run: gradle genSources --stacktrace
+        working-directory: advchunkvis
+      - name: Dump class signatures
+        run: |
+          set -x
+          mkdir -p out
+          jar_found=""
+          for j in $(find ~/.gradle ~/.cache advchunkvis/.gradle advchunkvis/build -name '*.jar' -size +5M 2>/dev/null); do
+            if unzip -l "$j" 2>/dev/null | grep -q 'net/minecraft/client/Minecraft.class'; then
+              echo "candidate: $j"
+              case "$j" in *sources*) cp "$j" out/minecraft-sources.jar ;; *) jar_found="$j" ;; esac
+            fi
+          done
+          echo "$jar_found" > out/jar-path.txt
+          unzip -Z1 "$jar_found" | grep -E '^(net/minecraft|com/mojang)/.*\.class$' | sed 's/\.class$//' > out/classes.txt
+          wc -l out/classes.txt
+          split -l 400 out/classes.txt out/chunk-
+          for c in out/chunk-*; do javap -p -classpath "$jar_found" $(cat "$c" | tr '/' '.' | sed 's/\$/\\$/g') >> out/api.txt 2>>out/javap-errors.txt || true; done
+          rm out/chunk-*
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mc-api
+          path: out/
