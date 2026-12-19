@@ -21,33 +21,25 @@ jobs:
       - name: Resolve Minecraft through Loom
         run: gradle build --stacktrace
         working-directory: advchunkvis
-      - name: Try to generate decompiled sources
+      - name: Generate decompiled sources
         continue-on-error: true
-        run: gradle genSources --stacktrace
+        run: gradle genSources --stacktrace > /tmp/gensources.log 2>&1; tail -30 /tmp/gensources.log
         working-directory: advchunkvis
-      - name: Dump class signatures
+      - name: Dump
         run: |
-          set -x
-          mkdir -p out
-          jar_found=""
-          for j in $(find ~/.gradle ~/.cache advchunkvis/.gradle advchunkvis/build -name '*.jar' -size +5M 2>/dev/null); do
-            if unzip -l "$j" 2>/dev/null | grep -q 'net/minecraft/client/Minecraft.class'; then
-              echo "candidate: $j"
-              case "$j" in *sources*) cp "$j" out/minecraft-sources.jar ;; *) jar_found="$j" ;; esac
-            fi
-          done
-          echo "$jar_found" > out/jar-path.txt
-          unzip -Z1 "$jar_found" | grep -E '^(net/minecraft|com/mojang)/.*\.class$' | sed 's/\.class$//' > out/classes.txt
-          wc -l out/classes.txt
-          split -l 400 out/classes.txt out/chunk-
-          for c in out/chunk-*; do javap -p -classpath "$jar_found" $(cat "$c" | tr '/' '.' | sed 's/\$/\\$/g') >> out/api.txt 2>>out/javap-errors.txt || true; done
-          rm out/chunk-*
-          ls -la out
+          mkdir -p /tmp/pub
+          find / -name '*.jar' -size +5M 2>/dev/null | grep -iE 'minecraft' > /tmp/pub/jars.txt || true
+          cat /tmp/pub/jars.txt
+          jar=$(grep -v sources /tmp/pub/jars.txt | head -1)
+          echo "$jar" > /tmp/pub/jar-path.txt
+          unzip -Z1 "$jar" | grep -E '\.class$' | sed 's/\.class$//' | tr '/' '.' > /tmp/pub/classes.txt
+          wc -l /tmp/pub/classes.txt
+          xargs -d '\n' -n 500 javap -p -classpath "$jar" < /tmp/pub/classes.txt 2>/tmp/pub/javap-errors.txt | gzip -9 > /tmp/pub/api.txt.gz || true
+          src=$(grep sources /tmp/pub/jars.txt | head -1 || true)
+          if [ -n "$src" ]; then cp "$src" /tmp/pub/mc-sources.jar; ls -la /tmp/pub/mc-sources.jar; fi
+          ls -la /tmp/pub
       - name: Publish dump to api-dump branch
         run: |
-          gzip -9 out/api.txt
-          mkdir -p /tmp/pub && cp out/api.txt.gz out/classes.txt out/jar-path.txt /tmp/pub/ || true
-          cp out/javap-errors.txt /tmp/pub/ || true
           cd /tmp/pub
           git init -q -b api-dump
           git config user.name github-actions
