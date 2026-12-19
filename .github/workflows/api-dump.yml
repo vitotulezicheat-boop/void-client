@@ -5,7 +5,7 @@ on:
     paths:
       - '.github/workflows/api-dump.yml'
 permissions:
-  contents: read
+  contents: write
 jobs:
   dump:
     runs-on: ubuntu-latest
@@ -43,7 +43,15 @@ jobs:
           for c in out/chunk-*; do javap -p -classpath "$jar_found" $(cat "$c" | tr '/' '.' | sed 's/\$/\\$/g') >> out/api.txt 2>>out/javap-errors.txt || true; done
           rm out/chunk-*
           ls -la out
-      - uses: actions/upload-artifact@v4
-        with:
-          name: mc-api
-          path: out/
+      - name: Publish dump to api-dump branch
+        run: |
+          gzip -9 out/api.txt
+          mkdir -p /tmp/pub && cp out/api.txt.gz out/classes.txt out/jar-path.txt /tmp/pub/ || true
+          cp out/javap-errors.txt /tmp/pub/ || true
+          cd /tmp/pub
+          git init -q -b api-dump
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add -A
+          git commit -qm "API dump"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" api-dump
